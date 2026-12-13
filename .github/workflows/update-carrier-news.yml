@@ -1,0 +1,76 @@
+name: Update Carrier Official News (携帯催事研修サイト)
+
+on:
+  schedule:
+    # 毎朝 08:00 JST (UTC 23:00 前日) : 最新の公式発表調査・ステータス更新
+    - cron: "0 23 * * *"
+    # 毎週金曜 17:00 JST (UTC 08:00) : 土日催事に向けた重要情報の更新確認
+    - cron: "0 8 * * 5"
+    # 毎週月曜 09:00 JST (UTC 00:00) : 週次差分まとめ・履歴スナップショット保存
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "実行モード (daily / friday / monday)"
+        required: false
+        default: "daily"
+        type: choice
+        options:
+          - daily
+          - friday
+          - monday
+
+permissions:
+  contents: write
+
+concurrency:
+  group: carrier-news-updater
+  cancel-in-progress: false
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Determine mode and run safe official news updater
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INPUT_MODE: ${{ github.event.inputs.mode }}
+          CRON_EXPR: ${{ github.event.schedule }}
+        run: |
+          MODE="${INPUT_MODE:-daily}"
+          if [ "$CRON_EXPR" = "0 8 * * 5" ]; then
+            MODE="friday"
+          elif [ "$CRON_EXPR" = "0 0 * * 1" ]; then
+            MODE="monday"
+          fi
+          echo "Running carrier news updater in mode=$MODE"
+          python3 scripts/update_carrier_news.py --data-dir keitai-saiji-manual/data --mode "$MODE"
+
+      - name: Validate generated JSON before commit
+        run: |
+          python3 -c '
+          import json, pathlib
+          data = json.loads(pathlib.Path("keitai-saiji-manual/data/news.json").read_text(encoding="utf-8"))
+          assert isinstance(data.get("items"), list) and len(data["items"]) >= 1, "items must not be empty"
+          print("Validated news.json items:", len(data["items"]))
+          '
+
+      - name: Commit and push updated news data (auto-triggers Vercel deploy)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add keitai-saiji-manual/data/
+          if git diff --cached --quiet; then
+            echo "No changes in news data."
+          else
+            git commit -m "chore(news): update carrier official news data [skip ci]"
+            git push
+          fi
