@@ -42,8 +42,13 @@ OFFICIAL_SOURCES: list[dict[str, str]] = [
     },
     {
         "brand": "au",
-        "brand_label": "au / UQ mobile",
-        "url": "https://newsroom.kddi.com/news/",
+        "brand_label": "au",
+        "url": "https://www.au.com/information/topic/",
+    },
+    {
+        "brand": "au",
+        "brand_label": "UQ mobile",
+        "url": "https://www.uqwimax.jp/annai/news_release/",
     },
     {
         "brand": "povo",
@@ -59,6 +64,11 @@ OFFICIAL_SOURCES: list[dict[str, str]] = [
         "brand": "ymobile",
         "brand_label": "Y!mobile",
         "url": "https://www.ymobile.jp/info/",
+    },
+    {
+        "brand": "softbank",
+        "brand_label": "LINEMO",
+        "url": "https://www.linemo.jp/info/",
     },
     {
         "brand": "rakuten",
@@ -83,12 +93,14 @@ def fetch_html(url: str, timeout: int = 20) -> str:
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "Mozilla/5.0 (compatible; EpsilonManualNewsChecker/1.0; +https://take920.com/keitai-saiji-manual/)",
+            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-            "Accept-Language": "ja,en;q=0.8",
+            "Accept-Language": "ja,en-US;q=0.9,en;q=0.8",
         },
     )
     ctx = ssl.create_default_context()
+    # ahamo等の一部公式サイトでOpenSSL 3のlegacy renegotiationエラーを回避
+    ctx.options |= getattr(ssl, "OP_LEGACY_SERVER_CONNECT", 0x4)
     with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
         raw = resp.read()
         charset = resp.headers.get_content_charset() or "utf-8"
