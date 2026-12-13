@@ -141,6 +141,7 @@
   let newsData = null;
   let activeBrand = "all";
   let activeStatus = "current"; // current(active+upcoming+ending_soon) | ended | all
+  let showAllNews = false;
 
   function formatJst(iso) {
     if (!iso) return "未確認";
@@ -187,25 +188,29 @@
       return;
     }
 
-    container.innerHTML = filtered
-      .map((item) => {
-        let cardCls = "news-card";
-        let typeBadgeCls = "n-tag";
-        if (item.status_group === "upcoming") {
-          cardCls += " st-upcoming";
-          typeBadgeCls += " t-up";
-        } else if (item.status_group === "ending_soon") {
-          cardCls += " st-ending";
-          typeBadgeCls += " t-endsoon";
-        } else if (item.status_group === "ended") {
-          cardCls += " st-ended";
-          typeBadgeCls += " t-ended";
-        }
-        const untilLabel = item.effective_until ? `${item.effective_until}（${item.end_date_status}）` : item.end_date_status || "未定";
-        const links = (item.source_urls || [])
-          .map((s) => `<a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.label}</a>`)
-          .join("");
-        return `
+    const visibleItems = showAllNews || activeBrand !== "all" || activeStatus !== "current" ? filtered : filtered.slice(0, 5);
+    const hasMore = visibleItems.length < filtered.length;
+
+    container.innerHTML =
+      visibleItems
+        .map((item) => {
+          let cardCls = "news-card";
+          let typeBadgeCls = "n-tag";
+          if (item.status_group === "upcoming") {
+            cardCls += " st-upcoming";
+            typeBadgeCls += " t-up";
+          } else if (item.status_group === "ending_soon") {
+            cardCls += " st-ending";
+            typeBadgeCls += " t-endsoon";
+          } else if (item.status_group === "ended") {
+            cardCls += " st-ended";
+            typeBadgeCls += " t-ended";
+          }
+          const untilLabel = item.effective_until ? `${item.effective_until}（${item.end_date_status}）` : item.end_date_status || "未定";
+          const links = (item.source_urls || [])
+            .map((s) => `<a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.label}</a>`)
+            .join("");
+          return `
         <article class="${cardCls}" id="news-${item.id}">
           <div class="news-card-head">
             <span class="n-tag t-brand">${item.brand_label}</span>
@@ -215,29 +220,45 @@
           </div>
           <h4 class="news-title">${item.title}</h4>
           <div class="news-dates">
-            <span>発表日: ${item.announced_at || "未確認"}</span>
             <span>適用開始: ${item.effective_from || "未確認"}</span>
             <span>終了: ${untilLabel}</span>
-            <span>最終確認: ${item.checked_at}（${item.verification_status}）</span>
-          </div>
-          <div class="news-diff">
-            <div><small>BEFORE / 変更前・旧条件</small>${item.before}</div>
-            <div><small>AFTER / 変更後・新条件</small><strong>${item.after}</strong></div>
-          </div>
-          <div style="font-size:0.8rem; color:var(--ink-sub); margin-bottom:8px;">
-            <strong>対象・条件:</strong> ${item.eligibility} ／ <strong>チャネル:</strong> ${item.channel}
+            <span>最終確認: ${item.checked_at}</span>
           </div>
           <div class="news-staff-note">
             <strong>スタッフ共有ポイント:</strong> ${item.staff_note}
           </div>
-          <div class="news-foot">
-            <div class="news-sources">公式出典: ${links}</div>
-            <span>区分A：キャリア公式確認情報</span>
-          </div>
+          <details class="news-detail-acc">
+            <summary>変更前後の詳細・適用条件・公式出典を開く</summary>
+            <div class="news-detail-body">
+              <div class="news-diff">
+                <div><small>BEFORE / 変更前・旧条件</small>${item.before}</div>
+                <div><small>AFTER / 変更後・新条件</small><strong>${item.after}</strong></div>
+              </div>
+              <div style="font-size:0.83rem; color:var(--ink-sub); margin-bottom:10px; line-height:1.75;">
+                <strong>対象・条件:</strong> ${item.eligibility}<br>
+                <strong>チャネル:</strong> ${item.channel} ／ <strong>発表日:</strong> ${item.announced_at || "未確認"}（${item.verification_status}）
+              </div>
+              <div class="news-foot">
+                <div class="news-sources">公式出典: ${links}</div>
+                <span>区分A：キャリア公式確認情報</span>
+              </div>
+            </div>
+          </details>
         </article>
       `;
-      })
-      .join("");
+        })
+        .join("") +
+      (hasMore
+        ? `<button type="button" id="showMoreNewsBtn" class="btn-more-news">他のニュースもすべて表示する（残り ${filtered.length - visibleItems.length} 件 / 全 ${filtered.length} 件）</button>`
+        : "");
+
+    const moreBtn = document.getElementById("showMoreNewsBtn");
+    if (moreBtn) {
+      moreBtn.addEventListener("click", () => {
+        showAllNews = true;
+        renderNews();
+      });
+    }
   }
 
   document.querySelectorAll("[data-news-brand]").forEach((btn) => {
@@ -437,6 +458,7 @@
       if (btn.dataset.srId && btn.dataset.srId.startsWith("news-")) {
         activeBrand = "all";
         activeStatus = "all";
+        showAllNews = true;
         renderNews();
       }
       switchTab(btn.dataset.srTab, btn.dataset.srId);
