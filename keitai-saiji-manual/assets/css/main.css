@@ -243,6 +243,149 @@ a { color: inherit; }
 .tab-btn.is-proto.active { color: var(--brass); border-bottom-color: var(--brass); }
 .tab-sep { width: 1px; height: 14px; background: var(--rule); margin: 0 4px; flex-shrink: 0; }
 
+/* 重要度3段階バー（すべて / 必須＋実践 / 必須だけ確認） */
+.prio-bar {
+  border-top: 1px solid var(--rule);
+  background: #FAF9F6;
+}
+.prio-bar-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 6px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  font-size: 0.75rem;
+}
+.prio-bar-inner::-webkit-scrollbar { display: none; }
+.prio-legend {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  color: var(--ink-sub);
+}
+.prio-legend-item { display: inline-flex; align-items: center; gap: 5px; }
+.prio-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.prio-filter-btn {
+  appearance: none;
+  font-family: var(--font-jp);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--ink-sub);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.prio-filter-btn.active {
+  background: var(--ink);
+  color: #FFFFFF;
+  border-color: var(--ink);
+}
+
+/* 重要度バッジ（必須 / 実践 / ＋α） */
+.prio-tag {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-jp);
+  line-height: 1.3;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+.prio-tag.p1 {
+  background: #1C1C1A;
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+}
+.prio-tag.p2 {
+  background: var(--accent-1-tint);
+  color: var(--accent-1);
+  border: 1px solid var(--accent-1-rule);
+  font-size: 0.69rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.prio-tag.p3 {
+  background: var(--paper-alt);
+  color: var(--ink-light);
+  border: 1px solid var(--rule);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+
+/* 重要度3段階のブロック視覚階層＆表示フィルタ */
+[data-prio="1"].panel,
+[data-prio="1"].note-bar {
+  background: #FFFFFF;
+  border-color: #C4C0B4;
+}
+[data-prio="1"].note-bar.is-ng {
+  background: var(--ng-bg);
+  border-color: #E2B8B8;
+  border-left: 3px solid var(--ng);
+}
+[data-prio="1"].note-bar.is-ok {
+  background: var(--ok-bg);
+  border-color: #B9D4C5;
+}
+[data-prio="1"].panel h4,
+[data-prio="1"].note-bar .note-bar-title {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: #161614;
+}
+[data-prio="1"].panel p,
+[data-prio="1"].panel ul,
+[data-prio="1"].note-bar {
+  font-size: 0.95rem !important;
+  color: #1F1F1D !important;
+  line-height: 1.9 !important;
+}
+
+[data-prio="3"].panel,
+[data-prio="3"].note-bar,
+[data-prio="3"].acc {
+  background: #F4F3EE;
+  border-color: #E6E3DA;
+  box-shadow: none;
+}
+[data-prio="3"].panel h4,
+[data-prio="3"].note-bar .note-bar-title,
+[data-prio="3"].acc > summary {
+  font-size: 0.9rem;
+  color: var(--ink-sub);
+}
+[data-prio="3"].panel p,
+[data-prio="3"].panel ul,
+[data-prio="3"].note-bar,
+[data-prio="3"].acc .acc-body {
+  font-size: 0.82rem !important;
+  color: #636058 !important;
+  line-height: 1.76 !important;
+}
+
+body[data-prio-filter="core"] [data-prio="3"] { display: none !important; }
+body[data-prio-filter="must"] [data-prio="2"],
+body[data-prio-filter="must"] [data-prio="3"] { display: none !important; }
+
 /* タブパネル表示制御 */
 .tab-panel { display: none; }
 .tab-panel.active { display: block; }
@@ -345,10 +488,10 @@ body.show-all-mode .tab-panel + .tab-panel { border-top: 3px double var(--rule);
 .logo-strip-row img.h-sm { height: 16px; }
 .logo-strip-row img.h-lg { height: 24px; }
 
-/* ── トップ：カテゴリポータルグリッド（AI風の上部カラー帯を廃し落ち着いた編集目次カードに） ── */
+/* ── トップ：カテゴリポータルグリッド（8カードが綺麗に収まる2×4ゆったり配列） ── */
 .portal-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   margin: 30px 0 12px;
 }
@@ -618,13 +761,14 @@ body.show-all-mode .tab-panel + .tab-panel { border-top: 3px double var(--rule);
 .article-block {
   padding: 46px 0;
   border-bottom: 1px solid var(--rule);
-  scroll-margin-top: 112px;
+  scroll-margin-top: 148px;
 }
-details.acc, .news-card, #sec-news { scroll-margin-top: 112px; }
+details.acc, .news-card, #sec-news { scroll-margin-top: 148px; }
 .sec-head {
   display: flex;
-  align-items: baseline;
-  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 12px;
   margin-bottom: 24px;
 }
 .sec-idx {
@@ -1258,6 +1402,8 @@ tbody tr:last-child td { border-bottom: none; }
   .header-top { padding: 8px 12px; gap: 8px; }
   .brand-link span.brand-text { display: none; }
   .header-actions .hide-sm { display: none; }
+  .prio-legend { display: none; }
+  .prio-bar-inner { justify-content: center; }
   .cover { padding: 22px 0 22px; }
   .cover-grid, .portal-grid, .interlude-grid,
   .cols-2, .cols-3, .cols-4, .compare-pair, .ladder,
@@ -1285,8 +1431,9 @@ tbody tr:last-child td { border-bottom: none; }
 @media print {
   * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
   body { background: #fff; font-size: 10pt; }
-  .site-header, .to-top, .subtabs, .news-filters, #tab-simulator { display: none !important; }
+  .site-header, .to-top, .subtabs, .news-filters, #tab-simulator, .prio-bar { display: none !important; }
   .tab-panel, .subtab-pane { display: block !important; }
+  [data-prio] { display: revert !important; }
   details.acc { border: 1px solid #ddd; }
   .wrap { max-width: 100%; padding: 0 6mm; }
   .part-opener, .closer-interlude { break-before: page; }

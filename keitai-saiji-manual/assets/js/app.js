@@ -32,7 +32,20 @@
     ["おーるでんか", "オール電化"],
     ["でんき", "ドコモでんき"],
     ["かいやくしんき", "解約新規"],
-    ["2年後に返す", "カエドキ"]
+    ["2年後に返す", "カエドキ"],
+    ["みぶんしょう", "本人確認書類"],
+    ["身分証", "本人確認書類"],
+    ["ほけんしょう", "資格確認書"],
+    ["保険証", "資格確認書"],
+    ["しかくかくにんしょ", "資格確認書"],
+    ["ほじょしょるい", "補助書類"],
+    ["ざいりゅう", "在留カード"],
+    ["こうざふりかえ", "口座振替"],
+    ["しんさ", "審査"],
+    ["じゅうまんえん", "10万円"],
+    ["みせいねん", "未成年"],
+    ["しんけんしゃ", "親権者同意書"],
+    ["あんしょうばんごう", "暗証番号"]
   ];
 
   function normalizeText(str) {
@@ -82,6 +95,11 @@
     if (scrollTargetId) {
       const el = document.getElementById(scrollTargetId);
       if (el) {
+        // 重要度フィルタで隠れている場合は自動で「すべて表示」へ戻す
+        if (document.body.dataset.prioFilter) {
+          const hiddenSelfOrParent = el.closest('[data-prio="2"], [data-prio="3"]');
+          if (hiddenSelfOrParent) setPrioFilter("all");
+        }
         // 該当要素が折りたたみ(details)内なら自動で開く
         let parent = el.closest("details");
         while (parent) {
@@ -99,6 +117,26 @@
   }
 
   window.switchManualTab = switchTab;
+
+  // 重要度3段階表示フィルタ（all / core / must）
+  function setPrioFilter(mode) {
+    if (!mode || mode === "all") {
+      delete document.body.dataset.prioFilter;
+      mode = "all";
+    } else {
+      document.body.dataset.prioFilter = mode;
+    }
+    document.querySelectorAll(".prio-filter-btn[data-prio-mode]").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.prioMode === mode);
+    });
+  }
+
+  document.addEventListener("click", (e) => {
+    const pBtn = e.target.closest(".prio-filter-btn[data-prio-mode]");
+    if (pBtn) {
+      setPrioFilter(pBtn.dataset.prioMode);
+    }
+  });
 
   tabBtns.forEach((btn) => {
     btn.addEventListener("click", () => switchTab(btn.dataset.tab));

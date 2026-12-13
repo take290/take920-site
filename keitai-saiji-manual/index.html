@@ -43,11 +43,28 @@
       <button class="tab-btn" data-tab="tab-outbound">03 外販催事</button>
       <span class="tab-sep"></span>
       <button class="tab-btn is-closer" data-tab="tab-products">04 商品・名義図解</button>
-      <button class="tab-btn is-closer" data-tab="tab-closing">05 紙クロ・光・反論集</button>
-      <button class="tab-btn" data-tab="tab-glossary">06 用語辞典</button>
+      <button class="tab-btn is-closer" data-tab="tab-registration">05 書類・支払・登録</button>
+      <button class="tab-btn is-closer" data-tab="tab-closing">06 紙クロ・光・反論集</button>
+      <button class="tab-btn" data-tab="tab-glossary">07 用語辞典</button>
       <button class="tab-btn is-proto" data-tab="tab-simulator">[試作] 料金計算</button>
     </div>
   </nav>
+
+  <div class="prio-bar" aria-label="読む優先度の切り替え">
+    <div class="prio-bar-inner">
+      <div class="prio-legend">
+        <span>重要度:</span>
+        <span class="prio-legend-item"><span class="prio-tag p1">必須</span> まず覚える</span>
+        <span class="prio-legend-item"><span class="prio-tag p2">実践</span> 現場で使う</span>
+        <span class="prio-legend-item"><span class="prio-tag p3">＋α</span> 応用・例外</span>
+      </div>
+      <div class="prio-controls">
+        <button type="button" class="prio-filter-btn active" data-prio-mode="all">すべて表示</button>
+        <button type="button" class="prio-filter-btn" data-prio-mode="core">必須＋実践</button>
+        <button type="button" class="prio-filter-btn" data-prio-mode="must">必須だけ確認</button>
+      </div>
+    </div>
+  </div>
 </header>
 
 <!-- ======================================================================
@@ -111,9 +128,17 @@
           <span class="portal-title">商品知識・カエドキ・名義図解</span>
           <span class="portal-desc">ドコモ最新プラン、カエドキ＆量販店値引き、dカードGOLD U、でんき・オール電化、home 5G HR02/HR03、契約者・利用者図解。</span>
         </button>
+        <button class="portal-card is-closer" data-jump-tab="tab-registration">
+          <span class="portal-title">書類・支払・審査・登録実務</span>
+          <span class="portal-desc">本人確認書類（2026最新・保険証廃止対応）、クレカ・口座振替、利用者・未成年書類、10万円超割賦審査、開通テストまで。</span>
+        </button>
         <button class="portal-card is-closer" data-jump-tab="tab-closing">
           <span class="portal-title">紙クロ見本・光早見表・反論集</span>
-          <span class="portal-desc">単身・家族・端末・一括比較の紙クロ4見本、光回線乗り換え早見表、断り文句15選、量販店3大スポット。</span>
+          <span class="portal-desc">単身・家族・端末・一括比較の紙クロ4見本、光回線乗り換え早見表、断り文句15選、インカム連携・量販店3大スポット。</span>
+        </button>
+        <button class="portal-card" data-jump-tab="tab-glossary">
+          <span class="portal-title">現場用語辞典（39語）</span>
+          <span class="portal-desc">客照・解約新規・カエドキ・資格確認書・10万円の壁など、現場略称を初心者向けに解説。</span>
         </button>
         <button class="portal-card is-proto" data-jump-tab="tab-simulator">
           <span class="portal-title">[試作] 料金シミュレーター</span>
@@ -191,24 +216,26 @@
       <div class="sec-head">
         <span class="sec-idx">01</span>
         <h3>仕事内容・稼働ステップと報酬の目安</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p2">実践</span>
       </div>
 
       <div class="cols-3">
-        <div class="panel">
+        <div class="panel" data-prio="1">
           <h4>仕事内容</h4>
           <ul>
             <li>家電量販店や商業施設（外販）で行う携帯販売イベントスタッフ</li>
             <li>学歴不問・未経験者歓迎・単発OK・友人応募OK</li>
           </ul>
         </div>
-        <div class="panel">
+        <div class="panel" data-prio="1">
           <h4>基本勤務時間</h4>
           <ul>
             <li><strong>10:00 〜 18:00</strong>（休憩1時間）が目安</li>
             <li>会場・シフトにより前後あり（前日までの案件詳細で確認）</li>
           </ul>
         </div>
-        <div class="panel">
+        <div class="panel" data-prio="2">
           <h4>契約形態・交通費・出張</h4>
           <ul>
             <li><strong>業務委託契約（個人事業主）</strong>での稼働（アルバイト・パートではない）</li>
@@ -218,7 +245,7 @@
         </div>
       </div>
 
-      <div class="ladder-card" aria-label="スキルアップと日当目安（参考例）">
+      <div class="ladder-card" data-prio="2" aria-label="スキルアップと日当目安（参考例）">
         <h4 class="ladder-card-title">スキルアップと日当目安（税込・参考例）</h4>
         <div class="ladder">
           <div class="ladder-col">
@@ -259,14 +286,14 @@
         <p class="ladder-footnote">※上記は参考目安であり一律保証ではありません。案件・役職・経験・地域・時期（年末年始等の繁忙期）・取引先・交通費/宿泊費条件により変動します。</p>
       </div>
 
-      <div class="note-bar is-ok">
+      <div class="note-bar is-ok" data-prio="2">
         <span class="note-bar-title">紹介制度（永続バックあり）</span>
         紹介した方が稼働に入ると、<strong>弊社粗利の20％を永続的に紹介者へ還元</strong>します（振込手数料のみ差引）。<br>
         ※紹介された稼働者本人の報酬額が減ることは一切ありません（適用条件の詳細は管理担当者へ確認）。
       </div>
 
-      <details class="acc">
-        <summary>稼働報酬の変動条件・前日オリエンテーションの詳細</summary>
+      <details class="acc" data-prio="3">
+        <summary><span class="prio-tag p3" style="margin-right:8px;">＋α</span> 稼働報酬の変動条件・前日オリエンテーションの詳細</summary>
         <div class="acc-body">
           <p style="margin-top:0;"><strong>確定報酬の確認について：</strong>実際の稼働単価・支払時期・交通費および宿泊費の支給条件・キャンセル／早退時の扱いは、必ず稼働前に共有される<strong>案件詳細資料および業務委託契約条件</strong>で確認してください（年末年始などの繁忙期は単価が上がる場合もありますが、全案件一律ではありません）。</p>
           <p style="margin-bottom:0;"><strong>前日オリエンテーション：</strong>案件により前日夜21時頃にオンライン実施。現場の雰囲気・目標・注力商材・集合方法を確認します。シフト提出後の変更は原則避け、難しい場合は速やかに管理担当者へ連絡してください。</p>
@@ -279,14 +306,15 @@
       <div class="sec-head">
         <span class="sec-idx">02</span>
         <h3>服装・身だしなみ・持ち物（量販店 vs 外販の違い）</h3>
+        <span class="prio-tag p1">必須</span>
       </div>
 
-      <div class="note-bar is-close" style="margin-top:0;">
+      <div class="note-bar is-close" data-prio="1" style="margin-top:0;">
         <span class="note-bar-title">最重要：最終指定は「前日までに共有される案件詳細資料」を優先！</span>
         <strong>家電量販店はスーツスタイルが基本</strong>、<strong>外販催事（モール・スーパー等）は落ち着いた私服が基本</strong>です。現場ごとの指定が直前に確定する場合もあるため、未着時は必ず管理担当者へ事前確認してください。
       </div>
 
-      <div class="table-scroll">
+      <div class="table-scroll" data-prio="1">
         <table>
           <thead>
             <tr>
@@ -323,7 +351,7 @@
         </table>
       </div>
 
-      <figure class="figure-plate">
+      <figure class="figure-plate" data-prio="1">
         <img src="./assets/img/dresscode-posture.jpg" alt="清潔感ある立ち姿勢とNG姿勢の比較イラスト">
         <div class="figure-bar cols-2">
           <div>
@@ -345,9 +373,10 @@
       <div class="sec-head">
         <span class="sec-idx">03</span>
         <h3>携帯業界の3層構造と4大キャリア比較</h3>
+        <span class="prio-tag p2">実践</span>
       </div>
 
-      <div class="carrier-tier">
+      <div class="carrier-tier" data-prio="2">
         <div class="carrier-tier-label">
           <strong>大手4大キャリア</strong>
         </div>
@@ -362,7 +391,7 @@
         </div>
       </div>
 
-      <div class="carrier-tier">
+      <div class="carrier-tier" data-prio="2">
         <div class="carrier-tier-label">
           <strong>サブブランド・オンライン系</strong>
         </div>
@@ -378,7 +407,7 @@
         </div>
       </div>
 
-      <div class="carrier-tier">
+      <div class="carrier-tier" data-prio="3">
         <div class="carrier-tier-label">
           <strong>格安SIM（MVNO）</strong>
         </div>
@@ -393,7 +422,7 @@
         </div>
       </div>
 
-      <div class="table-scroll">
+      <div class="table-scroll" data-prio="2">
         <table>
           <thead>
             <tr>
@@ -433,9 +462,10 @@
       <div class="sec-head">
         <span class="sec-idx">04</span>
         <h3>契約までの3段構造「Catch → Close → Register」</h3>
+        <span class="prio-tag p1">必須</span>
       </div>
 
-      <figure class="figure-plate">
+      <figure class="figure-plate" data-prio="1">
         <img src="./assets/img/workflow-3steps.jpg" alt="キャッチャー・クローザー・登録スタッフの3段階ワークフロー">
         <div class="figure-bar">
           <div>
@@ -473,8 +503,9 @@
       <div class="sec-head">
         <span class="sec-idx">01</span>
         <h3>1日のスケジュール（10:00〜18:00 基準例）</h3>
+        <span class="prio-tag p2">実践</span>
       </div>
-      <div class="v-timeline" aria-label="1日のスケジュール時間軸">
+      <div class="v-timeline" data-prio="2" aria-label="1日のスケジュール時間軸">
         <div class="vt-item ph-prep">
           <div class="vt-time">09:00</div>
           <div class="vt-dot"></div>
@@ -524,7 +555,7 @@
           <p class="vt-desc">店舗・現場責任者へ挨拶して退店。シフトーク等の稼働報告を期限内に完了する。</p>
         </div>
       </div>
-      <div class="note-bar">
+      <div class="note-bar" data-prio="3">
         <span class="note-bar-title">店舗の家電商品について聞かれたら</span>
         勝手に仕様や在庫を答えず、インカムで<strong>「イベントの〇〇です。〇〇をお客様がお探しです。どちらにございますか？」</strong>と確認するか、店舗社員様へ丁寧に引き継ぎます。
       </div>
@@ -534,8 +565,9 @@
       <div class="sec-head">
         <span class="sec-idx">02</span>
         <h3>量販店内での立ち振る舞い（OK / NG）</h3>
+        <span class="prio-tag p1">必須</span>
       </div>
-      <div class="compare-pair">
+      <div class="compare-pair" data-prio="1">
         <div class="ok-box">
           <h4>OK：店舗から信頼される動き</h4>
           <ul class="clean-list">
@@ -563,8 +595,10 @@
       <div class="sec-head">
         <span class="sec-idx">03</span>
         <h3>足を止める「4つのフック」と声かけ例</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p2">実践</span>
       </div>
-      <div class="cols-4" style="margin-bottom:14px;">
+      <div class="cols-4" data-prio="1" style="margin-bottom:14px;">
         <div class="panel tint-1">
 <h4>料金</h4><p style="font-size:0.82rem; margin:0;">「今より安くなるか料金比べてみますか？」</p></div>
         <div class="panel">
@@ -586,9 +620,10 @@
       <div class="sec-head">
         <span class="sec-idx">04</span>
         <h3>着座誘導フロー・4点引き継ぎ・答えなくてよい領域</h3>
+        <span class="prio-tag p1">必須</span>
       </div>
 
-      <div class="svg-frame">
+      <div class="svg-frame" data-prio="1">
         <svg viewBox="0 0 820 296" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="量販店キャッチャー着座誘導フロー">
           <text x="16" y="18" font-size="11" font-weight="700" fill="#78716C" font-family="DM Mono, monospace">量販店キャッチャー 着座誘導フロー</text>
           <line x1="16" y1="28" x2="804" y2="28" stroke="#E4E1D8" stroke-width="1"/>
@@ -622,7 +657,7 @@
         </svg>
       </div>
 
-      <div class="compare-pair">
+      <div class="compare-pair" data-prio="1">
         <div class="ok-box">
           <h4>良い引き継ぎ（事実＋時間＋未確認事項まで明確）</h4>
           <p style="margin:0; font-size:0.86rem; font-weight:700;">「auを2台利用中、ご自宅はSoftBank光です。料金が高いのが気になっていて、15分ほどお時間あり。端末残債は未確認です。」</p>
@@ -633,7 +668,7 @@
         </div>
       </div>
 
-      <div class="note-bar is-warn">
+      <div class="note-bar is-warn" data-prio="3">
         <span class="note-bar-title">キャッチャーが答えなくてよいこと（曖昧回答は厳禁）</span>
         細かな料金・割引条件 ／ キャンペーン適用可否や正確金額 ／ 違約金・端末残債 ／ 光回線工事条件 ／ dカード・でんき・セット条件 ／ 名義・法人・未成年など特殊ケース → <strong>「詳しい者に確認してご案内します」</strong>が100点です。
       </div>
@@ -656,9 +691,11 @@
       <div class="sec-head">
         <span class="sec-idx">01</span>
         <h3>家電量販店と外販催事の違い ＆ 外販営業の基本方針</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p2">実践</span>
       </div>
 
-      <figure class="figure-plate">
+      <figure class="figure-plate" data-prio="1">
         <img src="./assets/img/outbound-mall.jpg" alt="ショッピングモールの外販ブースで穏やかに挨拶するスタッフ">
         <div class="figure-bar cols-2">
           <div>
@@ -674,13 +711,13 @@
         </div>
       </figure>
 
-      <div class="note-bar" style="margin-top:0;">
+      <div class="note-bar" data-prio="1" style="margin-top:0;">
         <span class="note-bar-title">外販営業の基本方針：「唯一の正解」を押し付けない</span>
         最終目的は<strong>お客様のニーズを探り、適切な提案を行い、納得した契約獲得につなげること</strong>です。キャッチ数や着座数は中間指標であり目的そのものではありません。<br>
         誰がどこでヒアリングするか、景品をいつ渡すか、何をきっかけに着座するかは<strong>現場・イベント・ディレクター・クローザーの得意スタイルによって異なります</strong>。複数の型を知り、現場に合わせて柔軟に調整する力が外販の武器になります。
       </div>
 
-      <div class="table-scroll">
+      <div class="table-scroll" data-prio="1">
         <table>
           <thead>
             <tr>
@@ -701,8 +738,8 @@
         </table>
       </div>
 
-      <h4 style="margin:18px 0 10px; font-size:0.96rem;">会場別の特徴と現場での仮説</h4>
-      <div class="cols-4">
+      <h4 data-prio="2" style="margin:18px 0 10px; font-size:0.96rem;">会場別の特徴と現場での仮説</h4>
+      <div class="cols-4" data-prio="2">
         <div class="panel">
           <h4>大型ショッピングモール</h4>
           <p style="font-size:0.8rem; color:var(--ink-sub); margin:0;">家族連れ・食事前後が多い。ベビーカーや車椅子の通路を確保し、買い物途中なら「戻れる時間・予約」も提示。</p>
@@ -727,9 +764,10 @@
       <div class="sec-head">
         <span class="sec-idx">02</span>
         <h3>イベント設営・ブース構成と役割分担</h3>
+        <span class="prio-tag p2">実践</span>
       </div>
 
-      <div class="svg-frame">
+      <div class="svg-frame" data-prio="2">
         <svg viewBox="0 0 820 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="外販ブース推奨導線図">
           <text x="16" y="18" font-size="11" font-weight="700" fill="#78716C" font-family="DM Mono, monospace">外販ブース推奨導線図</text>
           <line x1="16" y1="28" x2="804" y2="28" stroke="#E4E1D8" stroke-width="1"/>
@@ -774,7 +812,7 @@
         <div class="svg-cap">設営チェック：開店前に施設への挨拶・入館手続き・避難口確保・電源/通信/端末/景品/承認済み価格表を点検し、終業時は原状回復と終了報告を行います。</div>
       </div>
 
-      <div class="cols-4">
+      <div class="cols-4" data-prio="2">
         <div class="panel tint-1">
           <h4>キャッチャー</h4>
           <p style="font-size:0.8rem; margin:0; color:var(--ink-sub);">許可範囲で声かけ・景品条件の正確な案内・相談意思確認・着座＆引き継ぎ。権限外の契約確約や端末操作はしない。</p>
@@ -799,6 +837,7 @@
       <div class="sec-head">
         <span class="sec-idx">03</span>
         <h3>イベント別のキャッチ方法と役割分担（複数パターン図解）</h3>
+        <span class="prio-tag p1">必須</span>
       </div>
       <p style="margin-top:0; font-size:0.88rem; color:var(--ink-sub);">イベント形式や現場方針によって、景品渡し・ヒアリング・着座の順番が変わります。代表的なパターンを切り替えて確認しましょう。</p>
 
@@ -943,9 +982,10 @@
       <div class="sec-head">
         <span class="sec-idx">04</span>
         <h3>おすすめの外販キャッチ方法：「こんにちは！」から始める挨拶キャッチ</h3>
+        <span class="prio-tag p1">必須</span>
       </div>
 
-      <div class="cols-2">
+      <div class="cols-2" data-prio="1">
         <div class="panel tint-1">
           <h4>なぜ「イベントでーす！」より「こんにちは！」が反応されやすいか</h4>
           <p style="font-size:0.85rem; margin:0 0 10px; color:var(--ink);">
@@ -975,9 +1015,10 @@
       <div class="sec-head">
         <span class="sec-idx">05</span>
         <h3>ディレクターの指示が少ない現場への対応 ＆ 成果が出ない日の改善</h3>
+        <span class="prio-tag p2">実践</span>
       </div>
 
-      <div class="cols-2">
+      <div class="cols-2" data-prio="2">
         <div class="panel tint-brass">
           <h4>指示が少ない現場では、近くのクローザーへ自分から確認する</h4>
           <p style="font-size:0.83rem; margin:0 0 8px; color:var(--ink-sub);">指示待ちで立ち尽くさず、到着後すぐ周囲のクローザーへ連携方法を確認しましょう（正式ルール・承認権限は責任者へ確認）。</p>
@@ -1004,10 +1045,11 @@
     </article>
 
     <!-- 3-6 外販クローザー・ディレクター実践（折りたたみでスッキリ整理） -->
-    <article id="sec-outbound-advanced" class="article-block">
+    <article id="sec-outbound-advanced" class="article-block" data-prio="3">
       <div class="sec-head">
         <span class="sec-idx">06</span>
         <h3>外販クローザー・ディレクター実践（KPI・コンプラ・イレギュラー対応）</h3>
+        <span class="prio-tag p3">＋α</span>
       </div>
 
       <details class="acc">
@@ -1075,9 +1117,10 @@
       <div class="sec-head">
         <span class="sec-idx">01</span>
         <h3>クローザー商談の4ステップと3秒プラン選定</h3>
+        <span class="prio-tag p1">必須</span>
       </div>
 
-      <div class="cols-4" style="margin-bottom:14px;">
+      <div class="cols-4" data-prio="1" style="margin-bottom:14px;">
         <div class="panel tint-2">
           <h4>現状の数字を把握</h4>
           <p style="font-size:0.8rem; color:var(--ink-sub); margin:0;">キャリア・ギガ・月額・家族人数・自宅ネット・端末残債・名義（契約者/利用者）を90秒で確認。</p>
@@ -1096,7 +1139,7 @@
         </div>
       </div>
 
-      <div class="svg-frame">
+      <div class="svg-frame" data-prio="1">
         <svg viewBox="0 0 820 206" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ドコモ系3秒プラン選定フロー">
           <text x="16" y="18" font-size="11" font-weight="700" fill="#CC0033" font-family="DM Mono, monospace">3秒プラン選定フロー（2026年12月 ドコモ基準）</text>
           <line x1="16" y1="28" x2="804" y2="28" stroke="#E4E1D8"/>
@@ -1150,10 +1193,12 @@
       <div class="sec-head">
         <span class="sec-idx">02</span>
         <h3>ドコモ主要料金プラン・通話オプション・割引併用ルール（2026年12月最新）</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p2">実践</span>
       </div>
 
       <!-- ドコモ MAX & ポイ活 -->
-      <div class="plan-sheet is-docomo">
+      <div class="plan-sheet is-docomo" data-prio="1">
         <div class="plan-sheet-head">
           <div class="plan-brand-left">
             <img src="./assets/logos/docomo.svg" alt="NTT docomo">
@@ -1215,7 +1260,7 @@
       </div>
 
       <!-- ドコモ mini2 & ahamo -->
-      <div class="cols-2">
+      <div class="cols-2" data-prio="1">
         <div class="plan-sheet is-teal" style="margin-bottom:0;">
           <div class="plan-sheet-head">
             <div class="plan-brand-left">
@@ -1249,7 +1294,7 @@
       </div>
 
       <!-- 通話・若年層・シニア・割引併用ルール -->
-      <div class="cols-2" style="margin-top:16px;">
+      <div class="cols-2" data-prio="2" style="margin-top:16px;">
         <div class="panel">
           <h4>通話オプション・若年層／シニア施策</h4>
           <ul>
@@ -1275,21 +1320,23 @@
       <div class="sec-head">
         <span class="sec-idx">03</span>
         <h3>いつでもカエドキプログラム ＆ 量販店独自の端末値引き</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p3">＋α</span>
       </div>
 
-      <div class="note-bar is-ok" style="margin-top:0;">
+      <div class="note-bar is-ok" data-prio="1" style="margin-top:0;">
         <span class="note-bar-title">お客様への伝え方のコツ：「2年後に返すやつ」とシンプルに伝える</span>
         お客様へ説明する際は、最初から「残価設定型24回払いのいつでもカエドキプログラム」と硬く話すより、<strong>「2年後に端末を返すやつ（2年返却の仕組み）」</strong>と伝えた方がずっと分かりやすくスッと入ります。<br>
         そのうえで、返却時の「プログラム利用料」や破損時の「故障時利用料」、返却せず使い続ける・一括で買う選択肢もセットで丁寧に補足しましょう。
       </div>
 
-      <div class="note-bar is-warn">
+      <div class="note-bar is-warn" data-prio="1">
         <span class="note-bar-title">最重要：公式施策（区分A）と量販店独自値引き（区分B）を分けて説明する</span>
         以下の金額例は<strong>仕組みを理解するための説明用の仮の金額</strong>です。実際の販売価格・購入時値引き・一括購入時の値引き可否は、必ず当日の店舗施策資料（区分B）と公式条件（区分A）で確認してください。
       </div>
 
       <!-- カエドキ仕組み図解SVG -->
-      <div class="svg-frame">
+      <div class="svg-frame" data-prio="1">
         <svg viewBox="0 0 820 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="いつでもカエドキプログラムと量販店値引きの仕組み図">
           <text x="16" y="18" font-size="11" font-weight="700" fill="#CC0033" font-family="DM Mono, monospace">カエドキプログラム＋量販店値引きの帯比較（説明用の仮金額例）</text>
           <line x1="16" y1="28" x2="804" y2="28" stroke="#E4E1D8"/>
@@ -1341,7 +1388,7 @@
       </div>
 
       <!-- プログラム利用料 vs 故障時利用料 の明確な区別 -->
-      <div class="cols-2">
+      <div class="cols-2" data-prio="1">
         <div class="panel tint-2">
           <h4>「プログラム利用料」とは？（返却時の制度手数料）</h4>
           <ul>
@@ -1362,8 +1409,8 @@
         </div>
       </div>
 
-      <details class="acc" style="margin-top:14px;">
-        <summary>いつでもカエドキプログラム＋・早期返却・他社乗換後の利用ルール詳細</summary>
+      <details class="acc" data-prio="3" style="margin-top:14px;">
+        <summary><span class="prio-tag p3" style="margin-right:8px;">＋α</span> いつでもカエドキプログラム＋・早期返却・他社乗換後の利用ルール詳細</summary>
         <div class="acc-body">
           <ul style="margin:0; padding-left:18px;">
             <li><strong>いつでもカエドキプログラム＋との違い</strong>：対象ハイエンド機種かつ<strong>smartあんしん補償の継続加入</strong>が条件。12〜22か月目に返却すると、残価だけでなく返却翌月〜23回目までの分割金も免除される（別途早期利用料等あり）。</li>
@@ -1381,9 +1428,10 @@
       <div class="sec-head">
         <span class="sec-idx">04</span>
         <h3>dカード GOLD U・GOLD・PLATINUM の仕組みと提案基準</h3>
+        <span class="prio-tag p2">実践</span>
       </div>
 
-      <div class="table-scroll">
+      <div class="table-scroll" data-prio="2">
         <table>
           <thead>
             <tr>
@@ -1488,15 +1536,17 @@
       <div class="sec-head">
         <span class="sec-idx">05</span>
         <h3>ドコモでんき・ガス（Basic vs Green とオール電化ルール）</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p2">実践</span>
       </div>
 
-      <div class="note-bar is-ok" style="margin-top:0;">
+      <div class="note-bar is-ok" data-prio="1" style="margin-top:0;">
         <span class="note-bar-title">現場での最初の聞き方はこの2つでだいたいOK</span>
         ①<strong>「ご自宅はオール電化ではないですか？」</strong> ／ ②<strong>「今は東京電力（※その地域の大手電力会社）ですか？」</strong><br>
         まずはこの2点を確認すればOKです。もし現在のプラン名まで分かればベストですが、電力会社や料金体系は<strong>地域によって大きく異なるため、細かい切替可否や試算はディレクターや常勤スタッフへ投げて確認</strong>するのが安全・確実です。
       </div>
 
-      <div class="note-bar is-ng">
+      <div class="note-bar is-ng" data-prio="1">
         <span class="note-bar-title">最重要ルール：オール電化住宅は「原則、積極提案の対象外」</span>
         ドコモでんきはオール電化向けの専用夜間料金プランに対応していない場合が多く、申込み不可、または切り替えると<strong>電気料金が高くなる可能性</strong>があります。研修上は、<strong>オール電化のご家庭を原則として積極提案の対象外</strong>にしてください（マンション全体で一括契約する高圧一括受電等も対象外）。
       </div>
@@ -1530,9 +1580,10 @@
       <div class="sec-head">
         <span class="sec-idx">06</span>
         <h3>home 5G（HR02 / HR03 比較 ＆ 一括1円×月々サポートの仕組み）</h3>
+        <span class="prio-tag p2">実践</span>
       </div>
 
-      <div class="table-scroll">
+      <div class="table-scroll" data-prio="2">
         <table>
           <thead>
             <tr>
@@ -1618,6 +1669,8 @@
       <div class="sec-head">
         <span class="sec-idx">07</span>
         <h3>契約者・利用者・支払者・各グループの完全図解（新人最重要）</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p3">＋α</span>
       </div>
       <p style="margin-top:0; font-size:0.88rem; color:var(--ink-sub);">
         現場で最もミスや誤案内が起きやすいのが「誰の名義で契約し、誰を利用者登録し、誰が払うのか」の違いです。4つの役割と3つのグループを家族構成図で整理しましょう。
@@ -1709,8 +1762,8 @@
         </div>
       </div>
 
-      <details class="acc">
-        <summary>MNP時の契約名義・名義変更・キャリア別の年齢／書類ルール</summary>
+      <details class="acc" data-prio="3">
+        <summary><span class="prio-tag p3" style="margin-right:8px;">＋α</span> MNP時の契約名義・名義変更・キャリア別の年齢／書類ルール</summary>
         <div class="acc-body">
           <div class="table-scroll" style="margin-top:0;">
             <table>
@@ -1760,9 +1813,10 @@
       <div class="sec-head">
         <span class="sec-idx">08</span>
         <h3>SIM / eSIM・MNP・データ移行・LINE・キャリアメール・補償・客照（きゃくしょう）</h3>
+        <span class="prio-tag p2">実践</span>
       </div>
 
-      <div class="cols-3">
+      <div class="cols-3" data-prio="2">
         <div class="panel">
           <h4>MNPワンストップ / 予約番号 / SIM</h4>
           <ul>
@@ -1795,9 +1849,10 @@
       <div class="sec-head">
         <span class="sec-idx">09</span>
         <h3>主要キャリア総合比較（料金・クレカ・電気・端末返却プログラム）</h3>
+        <span class="prio-tag p2">実践</span>
       </div>
 
-      <div class="table-scroll">
+      <div class="table-scroll" data-prio="2">
         <table>
           <thead>
             <tr>
@@ -1881,9 +1936,363 @@
 
 
 <!-- ======================================================================
-     TAB 5: 紙クロージング見本・光回線早見表・断り文句15選・売場戦術
+     TAB 5: 05 書類・支払・審査・登録実務（キャッチ〜開通まで）★新設
      ====================================================================== -->
-<section id="tab-closing" class="tab-panel closer-scope" data-tab-label="05 紙クロ・光・反論集">
+<section id="tab-registration" class="tab-panel closer-scope" data-tab-label="05 書類・支払・登録">
+  <div class="wrap">
+    <div class="part-opener">
+      <h2>05　書類・支払・審査・登録実務（キャッチ〜開通まで完全ガイド）</h2>
+      <p>せっかく商談がまとまっても、本人確認書類・支払手段・利用者書類・ログインID・審査条件の不備で登録が止まる（登録落ち）のが一番もったいないミス。事前確認から開通お渡しまでを一気通貫で整理します。</p>
+    </div>
+
+    <figure class="figure-plate">
+      <img src="./assets/img/kyc-documents.jpg" alt="契約手続きに必要なスマートフォン、本人確認書類、クレジットカード、キャッシュカード、チェックリストのイラスト">
+      <div class="figure-bar">
+        <div>
+          <div class="figure-col-label" style="color:var(--ink);">最重要確認①</div>
+          <div class="figure-col-title">本人確認書類（原本・現住所）</div>
+          <p class="figure-col-desc">2025年12月以降は従来の健康保険証は原則不可。マイナンバーカードや運転免許証の確認が最優先です。</p>
+        </div>
+        <div>
+          <div class="figure-col-label" style="color:var(--accent-1);">最重要確認②</div>
+          <div class="figure-col-title">支払手段（クレカ／キャッシュカード）</div>
+          <p class="figure-col-desc">契約者名義のクレカまたはキャッシュカード。家族名義の支払いは同意書や同席が必要になる点に注意します。</p>
+        </div>
+        <div>
+          <div class="figure-col-label" style="color:var(--accent-2);">最重要確認③</div>
+          <div class="figure-col-title">利用者書類・ID・MNP・審査枠</div>
+          <p class="figure-col-desc">子ども用の利用者書類、キャリアログインID・暗証番号、10万円超分割の有無を登録前に揃えます。</p>
+        </div>
+      </div>
+    </figure>
+
+    <!-- 5-1 一気通貫チェックマップ -->
+    <article id="sec-reg-journey" class="article-block">
+      <div class="sec-head">
+        <span class="sec-idx">01</span>
+        <h3>キャッチ → クロージング → 登録・開通 一気通貫マップ</h3>
+        <span class="prio-tag p1">必須</span>
+      </div>
+
+      <div class="svg-frame" data-prio="1">
+        <svg viewBox="0 0 820 198" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="キャッチから登録開通までの一気通貫確認フロー">
+          <text x="16" y="18" font-size="11.5" font-weight="800" fill="#1C1C1A">「登録落ち」を防ぐ！3段階の事前確認バトンリレー</text>
+          <line x1="16" y1="28" x2="804" y2="28" stroke="#E5E2DA"/>
+
+          <rect x="16" y="42" width="242" height="140" rx="8" fill="#F3F7F6" stroke="#165B53" stroke-width="1.5"/>
+          <text x="30" y="65" font-size="11.5" font-weight="900" fill="#165B53">① キャッチ段階</text>
+          <text x="30" y="88" font-size="10.2" fill="#1C1C1A">・現行キャリア / 台数 / 光</text>
+          <text x="30" y="107" font-size="10.2" fill="#1C1C1A">・本日の残り時間</text>
+          <text x="30" y="126" font-size="10.2" fill="#52504A">・今日契約できそうか</text>
+          <text x="30" y="145" font-size="10.2" fill="#52504A">（身分証・ご家族同行の有無）</text>
+          <text x="30" y="168" font-size="9.5" font-weight="700" fill="#165B53">→ 4点引き継ぎへ</text>
+
+          <line x1="258" y1="112" x2="284" y2="112" stroke="#1C1C1A" stroke-width="2"/>
+          <polygon points="280,107 288,112 280,117" fill="#1C1C1A"/>
+
+          <rect x="290" y="42" width="256" height="140" rx="8" fill="#FBF5F6" stroke="#B81D3A" stroke-width="1.5"/>
+          <text x="304" y="65" font-size="11.5" font-weight="900" fill="#B81D3A">② クロージング（成約直前）</text>
+          <text x="304" y="88" font-size="10.2" fill="#1C1C1A">・本人確認書類（原本・現住所一致）</text>
+          <text x="304" y="107" font-size="10.2" fill="#1C1C1A">・クレカ / キャッシュカード（暗証番号）</text>
+          <text x="304" y="126" font-size="10.2" fill="#1C1C1A">・子ども利用者書類 / 家族証明</text>
+          <text x="304" y="145" font-size="10.2" fill="#1C1C1A">・キャリアID / 暗証番号 / SMS受信可否</text>
+          <text x="304" y="168" font-size="9.5" font-weight="700" fill="#B81D3A">→ 引き継ぎメモ＋インカム報告</text>
+
+          <line x1="546" y1="112" x2="572" y2="112" stroke="#1C1C1A" stroke-width="2"/>
+          <polygon points="568,107 576,112 568,117" fill="#1C1C1A"/>
+
+          <rect x="578" y="42" width="226" height="140" rx="8" fill="#F9F6EE" stroke="#8C6A28" stroke-width="1.5"/>
+          <text x="592" y="65" font-size="11.5" font-weight="900" fill="#8C6A28">③ 登録〜開通お渡し</text>
+          <text x="592" y="88" font-size="10.2" fill="#1C1C1A">・ICチップ本人確認 / 審査確認</text>
+          <text x="592" y="107" font-size="10.2" fill="#1C1C1A">・重要事項説明・システム登録</text>
+          <text x="592" y="126" font-size="10.2" fill="#1C1C1A">・発信テスト＆4G/5G通信確認</text>
+          <text x="592" y="145" font-size="10.2" fill="#1C1C1A">・メール31日 / LINE / 補償確認</text>
+          <text x="592" y="168" font-size="9.5" font-weight="700" fill="#8C6A28">→ 不要メモ即シュレッダー</text>
+        </svg>
+      </div>
+
+      <div class="cols-3" data-prio="1">
+        <div class="panel" data-prio="1">
+          <h4>① キャッチ段階で軽く見ておくこと</h4>
+          <ul>
+            <li>今どのキャリアか・家族何台か・自宅のネット環境に加えて、<strong>「本日身分証はお持ちですか？」「ご家族はお揃いですか？」</strong>と手続き可否を把握できると親切。</li>
+            <li>身分証がない場合でも見積・予約で繋げる。</li>
+          </ul>
+        </div>
+        <div class="panel" data-prio="1">
+          <h4>② クロージングで絶対落とさない確認</h4>
+          <ul>
+            <li>契約意思が固まったら席を立つ前に<strong>本人確認書類の現住所・有効期限</strong>と<strong>支払カード有無</strong>を口頭確認。</li>
+            <li>MNP時の名義違いや10万円超の端末分割がある場合は、<strong>登録担当・常勤へ事前相談</strong>。</li>
+          </ul>
+        </div>
+        <div class="panel" data-prio="1">
+          <h4>③ 登録・開通お渡しでやり切ること</h4>
+          <ul>
+            <li>登録後は必ずお客様スマホで<strong>発信＆Wi-Fiオフ通信確認</strong>まで立ち会う。</li>
+            <li>控え書類を渡し、作業で使った手書きメモは<strong>その場でシュレッダー処理</strong>。</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- 5-2 本人確認書類（2026最新） -->
+    <article id="sec-kyc-docs" class="article-block">
+      <div class="sec-head">
+        <span class="sec-idx">02</span>
+        <h3>本人確認書類の最新ルール（健康保険証廃止・ICチップ・補助書類）</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p2">実践</span>
+      </div>
+
+      <div class="note-bar is-ng" data-prio="1">
+        <span class="note-bar-title">【必須・超重要】従来の「健康保険証」は原則すべて本人確認不可になりました</span>
+        不正契約防止・マイナ保険証移行に伴い、<strong>au（2023/5終了）・SoftBank（2023/6終了）・ドコモ＆楽天モバイル（2025/12/2終了）</strong>と、主要キャリアすべてで従来の健康保険証単体での本人確認が終了しています。<br>
+        ・現場で最も確実なのは<strong>「マイナンバーカード」</strong>または<strong>「運転免許証」</strong>の<strong>原本</strong>（有効期限内・現住所一致・コピーやスマホ写真不可）。<br>
+        ・2026年8月20日以降、ドコモ店頭ではマイナンバーカード・運転免許証・在留カード等の<strong>ICチップ読取（eKYC-IC）</strong>が厳格化されています。ICチップ破損時は受付不可になる場合があります。
+      </div>
+
+      <div class="table-scroll" data-prio="2">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:20%;">書類の種類</th>
+              <th style="width:16%;">単体受付目安</th>
+              <th>現場での確認ポイント・注意点（2026年基準）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>マイナンバーカード</strong><br><span class="prio-tag p1">最優先</span></td>
+              <td><span class="mark m-best">単体OK</span></td>
+              <td>全キャリア最速・最強。通知カード（紙）は不可。裏面のマイナンバー部分はシステムに保存しない・隠すルールを遵守。</td>
+            </tr>
+            <tr>
+              <td><strong>運転免許証 ／ 運転経歴証明書</strong></td>
+              <td><span class="mark m-best">単体OK</span></td>
+              <td>有効期限切れ・仮免許証は不可。<strong>引っ越し後に裏面の住所変更記載がない場合は補助書類が必須</strong>。</td>
+            </tr>
+            <tr>
+              <td><strong>資格確認書</strong><br><span style="font-size:0.74rem; color:var(--ink-light);">（健康保険証の代替）</span></td>
+              <td><span class="mark m-warn">条件付き・要確認</span></td>
+              <td><strong>ドコモ</strong>：未成年のお客様の本人確認等に利用可（成年単体は原則不可・例外は公式確認）。<br><strong>楽天モバイル</strong>：2025/12/2〜補助書類（6か月以内）と2点セット提出＋記号・番号マスキングで可。<br><strong>au / SB</strong>：原則顔写真付き推奨（特例や補助書類要否は必ず登録担当へ確認）。</td>
+            </tr>
+            <tr>
+              <td><strong>日本国パスポート</strong></td>
+              <td><span class="mark m-warn">補助書類要</span></td>
+              <td><strong>2020年2月以降発給（所持人記入欄＝現住所欄がない型）は単体不可</strong>。現住所確認の補助書類が別途必要、またはキャリア・店頭規定により受付不可の場合あり。</td>
+            </tr>
+            <tr>
+              <td><strong>身体障害者手帳・療育手帳等</strong></td>
+              <td><span class="mark m-good">確認要</span></td>
+              <td>現住所記載・有効期限・顔写真有無により補助書類が必要になる場合あり。</td>
+            </tr>
+            <tr>
+              <td><strong>補助書類</strong><br><span style="font-size:0.74rem; color:var(--ink-light);">（住所不一致・パスポート等時）</span></td>
+              <td>追加提出用</td>
+              <td><strong>発行3か月以内の住民票原本（マイナンバー記載なし）</strong>、または<strong>現住所記載の公共料金領収書（電気・ガス・水道等）</strong>。契約者本人または同居家族名義などキャリア条件を確認。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <details class="acc" data-prio="3">
+        <summary><span class="prio-tag p3" style="margin-right:8px;">＋α</span> 外国籍のお客様（在留カード）＆ 分割審査の在留期間注意</summary>
+        <div class="acc-body">
+          <ul style="margin:0; padding-left:18px;">
+            <li><strong>基本セット</strong>：<strong>在留カード ＋ 外国発行パスポート ＋ 現住所補助書類</strong>が原則（※在留資格が<strong>「永住者」</strong>の場合に限り在留カードのみで可能な場合あり）。特別永住者証明書は別途規定確認。</li>
+            <li><strong>ICチップ厳格化</strong>：2026年8月以降、ドコモ店頭等で在留カードのICチップ読取による確認を実施。</li>
+            <li><strong>分割払い（割賦）の落とし穴</strong>：在留期間の残日数が分割回数より短い場合（永住者除く）、端末の分割審査に通らないケースがほとんどです。一括払いまたはSIM単体契約も並行して検討し、必ず登録担当へ事前相談してください。</li>
+          </ul>
+        </div>
+      </details>
+    </article>
+
+    <!-- 5-3 支払手段 -->
+    <article id="sec-payment-docs" class="article-block">
+      <div class="sec-head">
+        <span class="sec-idx">03</span>
+        <h3>支払いに充てるクレジットカード・口座振替・名義違い対応</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p2">実践</span>
+      </div>
+
+      <div class="cols-2">
+        <div class="panel" data-prio="1">
+          <h4>基本の支払手段①：クレジットカード</h4>
+          <ul>
+            <li>原則<strong>契約者本人名義</strong>のカード（VISA / Mastercard / JCB / AMEX / Diners等、dカードなど）。</li>
+            <li><strong>有効期限切れ・利用停止中</strong>は登録エラーになるため事前確認。</li>
+            <li>オンライン連携やカード会社3Dセキュア等でパスワード・アプリ承認が必要になる場合あり。</li>
+          </ul>
+        </div>
+        <div class="panel" data-prio="1">
+          <h4>基本の支払手段②：口座振替（銀行引き落とし）</h4>
+          <ul>
+            <li>店頭では<strong>契約者本人名義のキャッシュカード（＋暗証番号4桁入力）</strong>で即時登録できる銀行が最もスムーズ。</li>
+            <li><strong>注意</strong>：一部地方銀行・ネット銀行・信用金庫等はキャッシュカード登録（Pay-easy口座振替）に非対応で、<strong>通帳＋銀行届出印</strong>が必要になる場合があります。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cols-2" style="margin-top:18px;">
+        <div class="panel" data-prio="2">
+          <h4>現場で詰まりやすい「デビット／プリペイドカード」</h4>
+          <ul>
+            <li><strong>デビットカード</strong>は一部国際ブランド対応カードを除き登録不可の場合や、<strong>回線料金は通っても端末の分割払い（割賦）では使えない</strong>ケースが多くあります。</li>
+            <li>プリペイドカード・バーチャルカードは原則不可。クロージング段階で「クレジットカードか通常の銀行キャッシュカードはお持ちですか？」と確認しておくと安全です。</li>
+          </ul>
+        </div>
+        <div class="panel" data-prio="2">
+          <h4>契約者と支払者が別名義（家族のカード・口座にする）</h4>
+          <ul>
+            <li>ドコモ等では、法定代理人または<strong>三親等以内のご家族名義</strong>の口座・カードを支払者に設定できます（※オンライン不可・原則<strong>店頭手続き限定</strong>）。</li>
+            <li>必要なもの：支払名義人本人の<strong>同伴</strong>、または所定の<strong>「支払名義人同意書」</strong>＋支払者の本人確認関係書類＋別姓/別住所時は<strong>家族関係証明（住民票・戸籍謄本等）</strong>。</li>
+          </ul>
+        </div>
+      </div>
+
+      <details class="acc" data-prio="3">
+        <summary><span class="prio-tag p3" style="margin-right:8px;">＋α</span> 初期事務手数料の精算方法・当日新規カード申込時の仮設定</summary>
+        <div class="acc-body">
+          <ul style="margin:0; padding-left:18px;">
+            <li><strong>事務手数料の支払い</strong>：多くは契約翌月の携帯電話料金と合算請求されますが、店舗独自精算・端末頭金などは当日レジ／店頭決済が必要な場合があります。</li>
+            <li><strong>dカード等を当日新規申込する場合</strong>：カード審査中・発送前でも携帯契約を先行するため、いったん既存のクレカや銀行口座を仮登録し、カード到着後に自動または手動切替する運用を確認しておきます。</li>
+            <li><strong>法人名義契約</strong>：登記事項証明書・社員証・法人決済口座等が必要となり、通常の催事ブースでは受付不可の現場が多いため必ずディレクターへ事前確認してください。</li>
+          </ul>
+        </div>
+      </details>
+    </article>
+
+    <!-- 5-4 利用者登録・未成年・家族割書類 -->
+    <article id="sec-user-minor-docs" class="article-block">
+      <div class="sec-head">
+        <span class="sec-idx">04</span>
+        <h3>利用者登録・未成年契約・家族割に必要な書類</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p2">実践</span>
+      </div>
+
+      <div class="note-bar is-ok" data-prio="1">
+        <span class="note-bar-title">【必須】親名義で子どもが使う「利用者登録」に必要な3点セット</span>
+        ① <strong>契約者（親）の本人確認書類</strong>（マイナンバーカード／運転免許証など原本）<br>
+        ② <strong>利用者（子ども）の本人確認書類</strong>（マイナンバーカード／資格確認書／学生証など、氏名と生年月日が確認できる原本）<br>
+        ③ <strong>親名義の支払手段</strong>（クレジットカードまたはキャッシュカード）<br>
+        ※利用者登録を忘れると「契約者（親）の年齢」で判定され、<strong>U15・U18・U22・親子割が適用されない事故</strong>になります！また利用者が18歳未満の場合は原則フィルタリングサービス（あんしんフィルター等）のご案内が必須です。
+      </div>
+
+      <div class="cols-2" data-prio="2">
+        <div class="panel" data-prio="2">
+          <h4>未成年本人の契約・親権者同意書</h4>
+          <ul>
+            <li><strong>18歳未満は原則「端末の分割審査」が通りません</strong>。そのため親名義契約＋子ども利用者登録が現場の基本です。</li>
+            <li>未成年本人名義で契約する場合やフィルタリングを不要とする場合などは、キャリア所定の<strong>「親権者同意書」</strong>と親権者の本人確認書類（および同伴または電話確認）が必要になります。</li>
+            <li>※「親名義＋子ども利用者」や「支払名義人違い」はオンラインショップでは完結できないケースが多く、店頭・催事ブースでのサポート価値が高い領域です。</li>
+          </ul>
+        </div>
+        <div class="panel" data-prio="2">
+          <h4>家族割・光セット割で別居・別姓の家族を入れる書類</h4>
+          <ul>
+            <li>同住所・同姓のご家族は本人確認書類だけでファミリー割引等を組めるケースが一般的です。</li>
+            <li><strong>別居・別姓の家族（例：離れて暮らす親・学生の子ども・婚姻後の家族）</strong>を家族割へ入れる場合は、三親等以内の親族であることを証明するため、<strong>発行3か月以内の住民票（マイナンバーなし原本）・戸籍謄本・自治体パートナーシップ証明</strong>などが必要です。</li>
+          </ul>
+        </div>
+      </div>
+
+      <details class="acc" data-prio="3">
+        <summary><span class="prio-tag p3" style="margin-right:8px;">＋α</span> 代理人来店（委任状）が原則NGになりやすい手続き</summary>
+        <div class="acc-body">
+          <p style="margin:0;">機種変更やプラン変更の一部は「委任状＋契約者原本書類確認＋代理人本人確認」で対応できる場合がありますが、<strong>新規契約・MNP・端末の割賦購入・名義変更</strong>は本人確認厳格化により代理人不可（契約者本人の来店必須）とするキャリアが大半です。ご家族の代わりに申込したいというお客様には、必ず登録担当へ可否確認のうえ「ご本人様のご来店が必要になる点」を丁寧に案内してください。</p>
+        </div>
+      </details>
+    </article>
+
+    <!-- 5-5 MNP・ID・10万円超割賦審査 -->
+    <article id="sec-mnp-credit-prep" class="article-block">
+      <div class="sec-head">
+        <span class="sec-idx">05</span>
+        <h3>登録前のID準備 ＆ 割賦審査「10万円の壁」と対策</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p2">実践</span>
+      </div>
+
+      <div class="panel" data-prio="1" style="margin-bottom:20px;">
+        <h4>登録席へバトンタッチする前に必ず揃えておく5項目</h4>
+        <div class="cols-2">
+          <ul>
+            <li><strong>① MNP予約番号 または ワンストップ準備</strong>：従来のMNP予約番号（有効期限15日・店頭必要残日数は各社規定確認）またはMNPワンストップ対象かどうか。</li>
+            <li><strong>② 転出元キャリアのID・パスワード</strong>：My docomo / My au / My SoftBank / 楽天ID。ワンストップ発行や解約確認でログインが必須。</li>
+            <li><strong>③ 4桁のネットワーク暗証番号</strong>：現在使っている回線の暗証番号。</li>
+          </ul>
+          <ul>
+            <li><strong>④ SMS2段階認証の受信環境</strong>：ログイン時のSMS認証は<strong>旧SIMを抜いて開通させる前</strong>に必ず完了させる！</li>
+            <li><strong>⑤ Apple ID / Googleアカウント・LINEバックアップ</strong>：本体も変える場合、サインインパスワード不明だとデータ移行やアプリ引継ぎが止まります。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 10万円の壁 帯図解 -->
+      <div class="svg-frame" data-prio="2">
+        <svg viewBox="0 0 820 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="割賦販売法における10万円の壁と審査の違い">
+          <text x="16" y="18" font-size="11.5" font-weight="800" fill="#B81D3A">スマホ分割審査「10万円の壁」（割賦販売法に基づく審査基準の違い）</text>
+          <line x1="16" y1="28" x2="804" y2="28" stroke="#E5E2DA"/>
+
+          <text x="16" y="60" font-size="11" font-weight="800" fill="#1D6446">分割総額 10万円以下</text>
+          <rect x="185" y="42" width="280" height="32" rx="4" fill="#F3F8F5" stroke="#1D6446" stroke-width="1.5"/>
+          <text x="325" y="62" text-anchor="middle" font-size="11" font-weight="800" fill="#1D6446">簡易審査（支払可能見込額調査が免除）</text>
+          <text x="476" y="62" font-size="10" fill="#52504A">※滞納歴・信用情報の照会は実施</text>
+
+          <line x1="465" y1="34" x2="465" y2="132" stroke="#B81D3A" stroke-width="1.5" stroke-dasharray="4,3"/>
+          <text x="472" y="42" font-size="9.5" font-weight="800" fill="#B81D3A">← 10万円ライン（頭金・値引後の分割契約総額で判定）</text>
+
+          <text x="16" y="108" font-size="11" font-weight="800" fill="#B81D3A">分割総額 10万円超</text>
+          <rect x="185" y="88" width="615" height="34" rx="4" fill="#FBF5F6" stroke="#B81D3A" stroke-width="1.5"/>
+          <text x="492" y="109" text-anchor="middle" font-size="11.2" font-weight="900" fill="#B81D3A">丁寧な審査（支払可能見込額調査が法律で義務化 → 年収・家族人数・住居形態・他社ローン残債を申告）</text>
+
+          <rect x="16" y="140" width="788" height="38" rx="6" fill="#F7F6F3" stroke="#E5E2DA"/>
+          <text x="28" y="163" font-size="10.2" fill="#1C1C1A"><strong>対策：</strong>信用情報に傷がなくても収入対比で落ちることがある。審査落ち時は ①頭金で10万以下にする ②一括払い ③別機種 ④SIMのみ契約 を提案！</text>
+        </svg>
+      </div>
+
+      <details class="acc" data-prio="3">
+        <summary><span class="prio-tag p3" style="margin-right:8px;">＋α</span> 回線数上限・TCA/TELESA（未納情報共有）・短期解約・SIMロック</summary>
+        <div class="acc-body">
+          <ul style="margin:0; padding-left:18px;">
+            <li><strong>1名義の回線数上限</strong>：各社おおむね<strong>最大2〜5回線程度</strong>が上限（過去の契約実績・支払履歴・同時申込数により制限あり）。同一名義で家族全員分（4〜5台）を契約する場合は上限枠を事前確認。</li>
+            <li><strong>不払者情報交換（TCA / TELESA）</strong>：他社で携帯料金の未納・強制解約があるとキャリア間で共有され、他社でも審査に通らない。</li>
+            <li><strong>短期解約と分割枠</strong>：短期間の複数契約・解約は審査NGの要因になり得る。既存端末の分割残債が多い場合も10万円超の審査で不利になる。</li>
+            <li><strong>持ち込み端末のSIMロック</strong>：2021年10月以降に国内キャリアから発売された機種は原則SIMフリーだが、それ以前の古い端末を他社SIMで使う場合は事前に転出元でSIMロック解除が必要。</li>
+          </ul>
+        </div>
+      </details>
+    </article>
+
+    <!-- 5-6 開通テスト・お渡し -->
+    <article id="sec-activation-close" class="article-block" style="border-bottom:none;">
+      <div class="sec-head">
+        <span class="sec-idx">06</span>
+        <h3>登録完了後の開通テスト・お渡し最終チェック 5点</h3>
+        <span class="prio-tag p1">必須</span>
+      </div>
+
+      <div class="panel" data-prio="1">
+        <h4>お客様をお見送りする前に必ず確認する5項目</h4>
+        <ol style="margin:0; padding-left:20px; line-height:1.95;">
+          <li><strong>発信テスト（111等）＆ モバイルデータ通信テスト</strong>：必ず<strong>自宅・店内Wi-Fiをオフにした状態</strong>でWebページが開くか、4G/5Gアンテナが立つかを確認する。</li>
+          <li><strong>APN構成プロファイル／eSIM設定確認</strong>：以前MVNOやサブブランドを使っていたiPhoneでは、<strong>古いAPN構成プロファイルが残っていると新しいSIMでもネットに繋がらない事故</strong>が頻発するため削除確認を行う。</li>
+          <li><strong>端末補償・有料オプションの案内</strong>：購入時しか入れない補償や、初月無料オプションの解除方法・時期を控えに書いてお渡しする。</li>
+          <li><strong>キャリアメール持ち運び（31日以内）・データ移行案内</strong>：@docomo/@ezweb/@softbankを残す場合の申込期限と、LINE・写真移行の注意点を再確認。</li>
+          <li><strong>書類返却・個人情報処理</strong>：免許証・クレカ等の返却忘れがないか指差し確認し、不要な手書きメモは<strong>即シュレッダー</strong>する。</li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ======================================================================
+     TAB 6: 06 紙クロージング見本・光回線早見表・断り文句15選・売場戦術
+     ====================================================================== -->
+<section id="tab-closing" class="tab-panel closer-scope" data-tab-label="06 紙クロ・光・反論集">
   <div class="wrap">
     <div class="part-opener">
       <h2>紙クロージング・光回線早見表・反論対応15選</h2>
@@ -1895,8 +2304,9 @@
       <div class="sec-head">
         <span class="sec-idx">01</span>
         <h3>商談冒頭の90秒ヒアリング 7項目チェック</h3>
+        <span class="prio-tag p1">必須</span>
       </div>
-      <div class="cols-4">
+      <div class="cols-4" data-prio="1">
         <div class="panel">
 <h4>キャリア＆月額</h4><p style="font-size:0.79rem; color:var(--ink-sub); margin:0;">今の携帯会社・プラン・毎月のおおよその支払額とデータ使用量（GB）。</p></div>
         <div class="panel">
@@ -1913,6 +2323,7 @@
       <div class="sec-head">
         <span class="sec-idx">02</span>
         <h3>紙クロージング（紙クロ）の書き順と実践見本 4パターン</h3>
+        <span class="prio-tag p1">必須</span>
       </div>
 
       <!-- 書き順ガイド -->
@@ -2111,10 +2522,12 @@
       <div class="sec-head">
         <span class="sec-idx">03</span>
         <h3>光回線の乗り換え早見表（現場でよく聞く主要回線）</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p3">＋α</span>
       </div>
       <p style="margin-top:0; font-size:0.86rem; color:var(--ink-sub);">複雑な分岐ツールを使わず、現場でよく聞く回線の「種別」「乗換手続き」「セット割」「注意点」を一目で確認できます。</p>
 
-      <div class="table-scroll">
+      <div class="table-scroll" data-prio="1">
         <table>
           <thead>
             <tr>
@@ -2200,13 +2613,13 @@
         </table>
       </div>
 
-      <div class="note-bar is-close">
+      <div class="note-bar is-close" data-prio="1">
         <span class="note-bar-title">現場用語「解約新規（かいやくしんき）」と手続きの順番</span>
         auひかり・NURO光・J:COMなどの独自回線からドコモ光へ切り替える場合、旧回線の解約も行うため現場では<strong>「解約新規」</strong>と呼ぶことがあります。<br>
         ただし<strong>実際の手続きの順番は必ず「① 新規契約（開通） → ② 旧回線の解約」</strong>です。先に旧回線を解約してしまうと工事待ちのあいだネットや固定電話が使えなくなるため、<strong>「呼び方は解約新規、順番は新規が先・解約が後」</strong>と必ずセットでお客様へ案内してください。
       </div>
 
-      <div class="cols-2">
+      <div class="cols-2" data-prio="3">
         <div class="panel">
           <h4>工事不要ホームルーター 3社比較（home 5G / Air / WiMAX）</h4>
           <ul>
@@ -2225,10 +2638,11 @@
     </article>
 
     <!-- 5-4 断り文句・反論対応集（15選） -->
-    <article id="sec-objections" class="article-block">
+    <article id="sec-objections" class="article-block" data-prio="2">
       <div class="sec-head">
         <span class="sec-idx">04</span>
         <h3>現場でよくある断り文句・反論対応集（全15パターン）</h3>
+        <span class="prio-tag p2">実践</span>
       </div>
       <p style="margin-top:0; font-size:0.86rem; color:var(--ink-sub);">
         強引に契約へ押し込むための「切り返し」ではありません。<strong>お客様が何に不安を感じているのかを受け止め、必要な事実を確認し、安心して判断してもらうための対応集</strong>です。
@@ -2401,10 +2815,11 @@
     </article>
 
     <!-- 5-5 量販店3大スポット & 引き継ぎシート -->
-    <article id="sec-store-zones" class="article-block">
+    <article id="sec-store-zones" class="article-block" data-prio="2">
       <div class="sec-head">
         <span class="sec-idx">05</span>
         <h3>家電量販店の3大スポット戦略（スイング・アクセサリー・大型家電）</h3>
+        <span class="prio-tag p2">実践</span>
       </div>
 
       <figure class="figure-plate">
@@ -2433,9 +2848,11 @@
       <div class="sec-head">
         <span class="sec-idx">06</span>
         <h3>引き継ぎチェック・調べ方スキル・最後に</h3>
+        <span class="prio-tag p1">必須</span>
+        <span class="prio-tag p3">＋α</span>
       </div>
 
-      <figure class="figure-plate">
+      <figure class="figure-plate" data-prio="1">
         <img src="./assets/img/team-intercom.jpg" alt="インカムを着けたイベントスタッフが常勤スタッフ・ディレクターと引き継ぎシートを見ながら相談している場面">
         <div class="figure-bar cols-2">
           <div>
@@ -2451,7 +2868,7 @@
         </div>
       </figure>
 
-      <div class="note-bar is-ok" style="margin-top:0;">
+      <div class="note-bar is-ok" data-prio="1" style="margin-top:0;">
         <span class="note-bar-title">引き継ぎで一番大事なのは「常勤スタッフ・ディレクターとのこまめな連携」</span>
         引き継ぎは最後の紙渡しだけで完結しません。<strong>インカムを積極的に使い、商談の途中でも定期的に報告・相談しに行く</strong>ことで、出せる特典の見落としや手戻りを防げます。<br>
         <strong>現場でそのまま使える連携フレーズ：</strong><br>
@@ -2461,7 +2878,7 @@
         ・「引き継ぎシートって店舗指定のものありますか？」
       </div>
 
-      <div class="cols-2" style="margin-bottom:20px;">
+      <div class="cols-2" data-prio="1" style="margin-bottom:20px;">
         <div class="panel">
           <h4>携帯（MNP等）の引き継ぎシートの書き方</h4>
           <ul>
@@ -2488,7 +2905,7 @@
         </div>
       </div>
 
-      <div class="panel tint-1">
+      <div class="panel tint-1" data-prio="3">
         <h4>分からない時に30秒で正確に調べる技術</h4>
         <ul>
           <li><strong>優先順位</strong>：①キャリア公式サイト（区分A） → ②当日店舗の書面価格表（区分B） → ③責任者/登録担当へ確認。</li>
@@ -2512,9 +2929,9 @@
 </section>
 
 <!-- ======================================================================
-     TAB 6: 用語辞典（data/glossary.json から動的描画）
+     TAB 7: 用語辞典（data/glossary.json から動的描画）
      ====================================================================== -->
-<section id="tab-glossary" class="tab-panel" data-tab-label="06 用語辞典">
+<section id="tab-glossary" class="tab-panel" data-tab-label="07 用語辞典">
   <div class="wrap" style="padding-bottom:56px;">
     <div class="part-opener">
       <h2>携帯催事 用語辞典（略称・表記揺れ対応）</h2>
