@@ -126,17 +126,15 @@
     });
   }
 
-  // サブタブ切替（紙クロ見本・外販パターン等）
-  document.querySelectorAll("[data-subtabs]").forEach((group) => {
-    const btns = group.querySelectorAll(".subtab-btn");
-    const panes = group.querySelectorAll(".subtab-pane");
-    btns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const target = btn.dataset.subtarget;
-        btns.forEach((b) => b.classList.toggle("active", b === btn));
-        panes.forEach((p) => p.classList.toggle("active", p.id === target));
-      });
-    });
+  // サブタブ切替（紙クロ見本・外販パターン等：デリゲーションで確実に動作）
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".subtab-btn[data-subtarget]");
+    if (!btn) return;
+    const group = btn.closest("[data-subtabs]");
+    if (!group) return;
+    const target = btn.dataset.subtarget;
+    group.querySelectorAll(".subtab-btn[data-subtarget]").forEach((b) => b.classList.toggle("active", b === btn));
+    group.querySelectorAll(".subtab-pane").forEach((p) => p.classList.toggle("active", p.id === target));
   });
 
   // ── ニュース読み込み & フィルター描画 ──
@@ -233,8 +231,8 @@
             <summary>変更前後の詳細・適用条件・公式出典を開く</summary>
             <div class="news-detail-body">
               <div class="news-diff">
-                <div><small>BEFORE / 変更前・旧条件</small>${item.before}</div>
-                <div><small>AFTER / 変更後・新条件</small><strong>${item.after}</strong></div>
+                <div><small>変更前・旧条件</small>${item.before}</div>
+                <div><small>変更後・新条件</small><strong>${item.after}</strong></div>
               </div>
               <div style="font-size:0.83rem; color:var(--ink-sub); margin-bottom:10px; line-height:1.75;">
                 <strong>対象・条件:</strong> ${item.eligibility}<br>
