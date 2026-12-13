@@ -24,6 +24,13 @@
     "https://povo.jp/news/newsrelease/20261201_01/"
   ],
   "softbank": [
+    "https://www.linemo.jp/process/#sbym",
+    "https://www.linemo.jp/process/apn/",
+    "https://www.linemo.jp/process/notice_sbym/",
+    "https://www.linemo.jp/service/premium_linemo/",
+    "https://www.linemo.jp/service/paypay/",
+    "https://www.linemo.jp/campaign/free_call2/",
+    "https://www.linemo.jp/",
     "https://www.softbank.jp/corp/aboutus/public/usim/"
   ],
   "ymobile": [
@@ -53,5 +60,36 @@
     "https://corp.mobile.rakuten.co.jp/news/press/2026/0910_01/",
     "https://corp.mobile.rakuten.co.jp/news/press/2026/0909_01/",
     "https://corp.mobile.rakuten.co.jp/news/press/2026/0818_01/"
+  ],
+  "ahamo": [
+    "https://ahamo.com/products",
+    "https://ahamo.com/column",
+    "https://ahamo.com/website",
+    "https://www.docomo.ne.jp/service/smart_anshin_hoshou/",
+    "https://ahamo.com/news/hggn900000002ndd.html",
+    "https://ahamo.com/news/hggn9000000013vt.html",
+    "https://ahamo.com/news/hggn900000000w2b.html",
+    "https://www.docomo.ne.jp/info/news_release/2026/09/25_00.html",
+    "https://www.docomo.ne.jp/info/notice/page/260901_00.html",
+    "https://www.docomo.ne.jp/info/notice/page/260828_00_m.html",
+    "https://ahamo.com/news/ima1bh0000019kez.html",
+    "https://www.docomo.ne.jp/info/news_release/2026/08/06_00.html"
+  ],
+  "au": [
+    "https://www.uqwimax.jp/mobile/gimon/",
+    "https://www.uqwimax.jp/mobile/plan/",
+    "https://www.uqwimax.jp/mobile/plan/komikomi-pv/",
+    "https://www.uqwimax.jp/mobile/plan/option/",
+    "https://www.uqwimax.jp/mobile/simulation/",
+    "https://www.uqwimax.jp/mobile/plan/kurikoshi-5g/",
+    "https://www.uqwimax.jp/mobile/plan/kurikoshi/",
+    "https://www.uqwimax.jp/mobile/plan/3g-norikae/",
+    "https://www.uqwimax.jp/wimax/gimon/",
+    "https://www.uqwimax.jp/wimax/plan/",
+    "https://www.uqwimax.jp/wimax/plan/gigahodai_plus2/",
+    "https://www.uqwimax.jp/annai/news_release/202611301.html",
+    "https://www.au.com/payment/prepaid/",
+    "https://www.au.com/payment/card/",
+    "https://www.au.com/energy/"
   ]
 }
