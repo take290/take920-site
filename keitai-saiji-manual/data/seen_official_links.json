@@ -1,5 +1,6 @@
 {
   "docomo": [
+    "https://www.docomo-fg.com/info/news_release/20261215_001.html",
     "https://www.docomo.ne.jp/info/news_release/2026/12/14_00.html",
     "https://www.docomo.ne.jp/info/news_release/2026/11/25_00.html",
     "https://www.docomo.ne.jp/info/news_release/2026/11/25_01.html",
@@ -17,12 +18,14 @@
     "https://povo.jp/consider/voice/",
     "https://povo.jp/povo_room/",
     "https://povo.jp/procedure/au/caution/",
+    "https://povo.jp/news/newsrelease/20261215_02/",
+    "https://povo.jp/news/newsrelease/20261215_01/",
     "https://povo.jp/news/newsrelease/20261210_01/",
     "https://povo.jp/news/newsrelease/20261208_01/",
     "https://povo.jp/news/newsrelease/20261203_01/",
     "https://povo.jp/news/newsrelease/20261201_03/",
-    "https://povo.jp/news/newsrelease/20261201_02/",
-    "https://povo.jp/news/newsrelease/20261201_01/"
+    "https://povo.jp/news/newsrelease/20261201_01/",
+    "https://povo.jp/news/newsrelease/20261201_02/"
   ],
   "softbank": [
     "https://www.linemo.jp/process/#sbym",
@@ -91,7 +94,7 @@
     "https://www.uqwimax.jp/wimax/plan/gigahodai_plus2/",
     "https://www.uqwimax.jp/annai/news_release/202611301.html",
     "https://www.au.com/payment/prepaid/",
-    "https://www.au.com/payment/card/",
-    "https://www.au.com/energy/"
+    "https://www.au.com/energy/",
+    "https://www.au.com/payment/card/"
   ]
 }
