@@ -39,6 +39,7 @@
   ],
   "ymobile": [
     "https://www.ymobile.jp/sp/simulation/",
+    "https://www.ymobile.jp/info/press/2026/26121601.html",
     "https://www.ymobile.jp/info/press/2026/26120801.html",
     "https://www.ymobile.jp/info/press/2026/26120101.html",
     "https://stn.mb.softbank.jp/H8J0S",
@@ -49,8 +50,8 @@
     "https://stn.mb.softbank.jp/S2X1g",
     "https://www.softbank.jp/mobile/special/hawks-nipponchampions2026/?utm_source=owned&utm_medium=social&utm_campaign=_mobile_hsp_hawkschampion2026_20260928_034",
     "https://www.ymobile.jp/info/press/2026/26102701.html",
-    "https://www.ymobile.jp/cp/",
-    "https://www.ymobile.jp/info/press/2026/26101602.html"
+    "https://www.ymobile.jp/info/press/2026/26101602.html",
+    "https://www.ymobile.jp/cp/"
   ],
   "rakuten": [
     "https://corp.mobile.rakuten.co.jp/news/press/2026/1210_01/",
@@ -93,8 +94,8 @@
     "https://www.uqwimax.jp/wimax/plan/",
     "https://www.uqwimax.jp/wimax/plan/gigahodai_plus2/",
     "https://www.uqwimax.jp/annai/news_release/202611301.html",
-    "https://www.au.com/payment/prepaid/",
     "https://www.au.com/energy/",
-    "https://www.au.com/payment/card/"
+    "https://www.au.com/payment/card/",
+    "https://www.au.com/payment/prepaid/"
   ]
 }
