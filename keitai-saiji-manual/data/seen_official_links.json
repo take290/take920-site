@@ -18,14 +18,16 @@
     "https://povo.jp/consider/voice/",
     "https://povo.jp/povo_room/",
     "https://povo.jp/procedure/au/caution/",
+    "https://povo.jp/news/newsrelease/20261217_02/",
+    "https://povo.jp/news/newsrelease/20261217_01/",
     "https://povo.jp/news/newsrelease/20261215_02/",
     "https://povo.jp/news/newsrelease/20261215_01/",
     "https://povo.jp/news/newsrelease/20261210_01/",
     "https://povo.jp/news/newsrelease/20261208_01/",
+    "https://povo.jp/news/newsrelease/20261201_02/",
     "https://povo.jp/news/newsrelease/20261203_01/",
-    "https://povo.jp/news/newsrelease/20261201_03/",
     "https://povo.jp/news/newsrelease/20261201_01/",
-    "https://povo.jp/news/newsrelease/20261201_02/"
+    "https://povo.jp/news/newsrelease/20261201_03/"
   ],
   "softbank": [
     "https://www.linemo.jp/process/#sbym",
@@ -50,8 +52,8 @@
     "https://stn.mb.softbank.jp/S2X1g",
     "https://www.softbank.jp/mobile/special/hawks-nipponchampions2026/?utm_source=owned&utm_medium=social&utm_campaign=_mobile_hsp_hawkschampion2026_20260928_034",
     "https://www.ymobile.jp/info/press/2026/26102701.html",
-    "https://www.ymobile.jp/info/press/2026/26101602.html",
-    "https://www.ymobile.jp/cp/"
+    "https://www.ymobile.jp/cp/",
+    "https://www.ymobile.jp/info/press/2026/26101602.html"
   ],
   "rakuten": [
     "https://corp.mobile.rakuten.co.jp/news/press/2026/1210_01/",
@@ -94,8 +96,8 @@
     "https://www.uqwimax.jp/wimax/plan/",
     "https://www.uqwimax.jp/wimax/plan/gigahodai_plus2/",
     "https://www.uqwimax.jp/annai/news_release/202611301.html",
-    "https://www.au.com/energy/",
+    "https://www.au.com/payment/prepaid/",
     "https://www.au.com/payment/card/",
-    "https://www.au.com/payment/prepaid/"
+    "https://www.au.com/energy/"
   ]
 }
