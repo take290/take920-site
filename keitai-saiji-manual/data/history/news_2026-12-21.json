@@ -1,0 +1,400 @@
+{
+  "schema_version": "1.0",
+  "last_checked_at": "2026-12-21T10:52:15+09:00",
+  "last_verified_update_at": "2026-12-17T12:03:36+09:00",
+  "check_summary": "2026年12月7日〜13日の公式発表・主要改定および12月中旬以降の開始・終了予定を反映済み。現場独自施策は公開確定欄から分離しています。",
+  "failed_brands": [],
+  "morning_brief_60s": [
+    "ahamoは12/1から40GB 3,135円の段階制（60GB 4,125円／120GB 5,115円）。旧30GB・2,970円で見積らない。",
+    "12/16からドコモ smartあんしん補償の機種別料金が改定。12/15以前の見積を翌日以降に流用しない。",
+    "12/16以降、いつでもカエドキプログラム＋の早期利用料条件を再確認する（12/15までの掲載表あり）。",
+    "au／UQのMNPおトク割（iPhone 17e 256GB最大44,000円引）は対象容量・MNP条件と返却時利用料をセットで説明。",
+    "12/17にau機種変更ゴールド割・ずっとauでありがとう割・楽天モバイルへOPPO Find X10追加予定。12/22にSBオンライン割（Galaxy Z Flip7）終了予定。",
+    "全国共通の公式施策（区分A）と量販店・催事の書面承認施策（区分B）を必ず分け、未確認金額は確約しない。"
+  ],
+  "items": [
+    {
+      "id": "docomo-smart-anshin-20261216",
+      "brand": "docomo",
+      "brand_label": "NTTドコモ",
+      "category": "カード・オプション",
+      "change_type": "変更予定",
+      "status_group": "active",
+      "title": "smartあんしん補償 対象機種の月額料金改定（12/16〜）",
+      "announced_at": "2026-12-01",
+      "effective_from": "2026-12-16",
+      "effective_until": null,
+      "end_date_status": "未定",
+      "checked_at": "2026-12-13",
+      "before": "2026年12月15日までの改定前月額料金",
+      "after": "2026年12月16日以降の新規補償契約に改定後料金を適用（機種別表で要確認）",
+      "eligibility": "対象機種の新規補償契約者（既存契約の例外は公式表確認）",
+      "channel": "全チャネル（ドコモショップ・量販店・オンライン等）",
+      "channel_badge": "公式共通",
+      "staff_note": "12/15以前の見積書・月額試算を12/16以降へそのまま流用しないこと。対象機種の最新月額を当日価格表と公式ページで照合する。",
+      "source_urls": [
+        {
+          "label": "ドコモ公式 smartあんしん補償",
+          "url": "https://www.docomo.ne.jp/service/smart_anshin_hoshou/"
+        }
+      ],
+      "verification_status": "確認済み"
+    },
+    {
+      "id": "docomo-kaedoki-plus-20261215",
+      "brand": "docomo",
+      "brand_label": "NTTドコモ",
+      "category": "端末",
+      "change_type": "終了",
+      "status_group": "ended",
+      "title": "いつでもカエドキプログラム／プログラム＋ 条件掲載確認（12/15区切り表あり）",
+      "announced_at": "2026-12-11",
+      "effective_from": "2026-03-05",
+      "effective_until": "2026-12-15",
+      "end_date_status": "一部表の区切り日あり（12/16以降要再確認）",
+      "checked_at": "2026-12-13",
+      "before": "2026/3/4までの加入は新プログラム利用料の対象外",
+      "after": "2026/3/5以降の個人名義加入は返却時プログラム利用料（最大22,000円・買替えおトク割で免除可）あり。プログラム＋早期利用料は12/15までの表が掲載",
+      "eligibility": "対象機種を所定の残価設定型24回払いで購入する個人名義等",
+      "channel": "全チャネル（値引きはチャネル別）",
+      "channel_badge": "公式共通",
+      "staff_note": "12/16以降の早期利用料テーブルを必ず再確認。購入時値引き・残価免除・プログラム利用料・故障時利用料（22,000円/2,200円）を混同せず案内する。",
+      "source_urls": [
+        {
+          "label": "いつでもカエドキプログラム公式",
+          "url": "https://www.docomo.ne.jp/campaign_event/kaedoki_program/"
+        },
+        {
+          "label": "いつでもカエドキプログラム＋公式",
+          "url": "https://www.docomo.ne.jp/campaign_event/kaedoki_program_plus/"
+        }
+      ],
+      "verification_status": "確認済み"
+    },
+    {
+      "id": "docomo-5g-welcome-20261207",
+      "brand": "docomo",
+      "brand_label": "NTTドコモ",
+      "category": "端末",
+      "change_type": "変更",
+      "status_group": "active",
+      "title": "5G WELCOME割 対象端末・割引額（12/7時点掲載）",
+      "announced_at": "2026-12-07",
+      "effective_from": "2026-12-07",
+      "effective_until": null,
+      "end_date_status": "未定",
+      "checked_at": "2026-12-13",
+      "before": "前週機種別金額との差分は現行表で都度照合",
+      "after": "対象端末・契約種別ごとに割引またはポイント進呈（例：iPhone 18 Pro Max 1TBに11,000円欄あり。該当契約区分は現行表確認）",
+      "eligibility": "対象機種の他社MNP・新規等（機種により契約種別が異なる）",
+      "channel": "店頭／オンライン（金額・対象が異なる場合あり）",
+      "channel_badge": "チャネル別条件あり",
+      "staff_note": "全機種一律で案内しない。店頭（量販店・外販）とオンラインショップの金額差に注意し、必ず当日配布の価格表を優先する。",
+      "source_urls": [
+        {
+          "label": "ドコモ公式 5G WELCOME割",
+          "url": "https://www.docomo.ne.jp/campaign_event/5g-welcome_wari/"
+        }
+      ],
+      "verification_status": "一部未確認（機種別差分は当日表確認）"
+    },
+    {
+      "id": "docomo-ahamo-mini2-20261201",
+      "brand": "ahamo",
+      "brand_label": "ahamo / docomo",
+      "category": "料金プラン",
+      "change_type": "変更",
+      "status_group": "active",
+      "title": "ahamo新段階制（40/60/120GB）および ドコモ mini2 開始",
+      "announced_at": "2026-09-25",
+      "effective_from": "2026-12-01",
+      "effective_until": null,
+      "end_date_status": "恒常プラン",
+      "checked_at": "2026-12-13",
+      "before": "旧ahamo 30GB 2,970円（大盛り別OP）／ 旧ドコモ mini 4GB 2,750円・10GB 3,850円",
+      "after": "ahamo 〜40GB 3,135円・〜60GB 4,125円・〜120GB 5,115円 ／ mini2 〜6GB 3,278円（最大割後858円）・〜12GB 4,598円（最大割後2,178円）",
+      "eligibility": "新規・MNP・プラン変更（既存miniからmini2への自動移行なし。11/1時点の既存ahamo大盛り未契約者は40GB上限自動設定）",
+      "channel": "全チャネル（ahamo店頭受付条件はチャネル規定確認）",
+      "channel_badge": "公式共通",
+      "staff_note": "最重要改定！旧2,970円・旧30GB・旧mini 4GB/10GBで絶対に見積もらないこと。mini2はファミリー割引（2回線〜▲550円）が対象になった点も押さえる。",
+      "source_urls": [
+        {
+          "label": "ドコモ公式 12月料金改定発表",
+          "url": "https://www.docomo.ne.jp/info/news_release/2026/09/25_00.html"
+        },
+        {
+          "label": "ドコモ 現行料金プラン",
+          "url": "https://www.docomo.ne.jp/charge/promotion/eraberu/"
+        }
+      ],
+      "verification_status": "確認済み"
+    },
+    {
+      "id": "docomo-hikari10g-marutto-20261201",
+      "brand": "docomo",
+      "brand_label": "ドコモ光 / ahamo光",
+      "category": "固定回線・セット割",
+      "change_type": "新設",
+      "status_group": "active",
+      "title": "ドコモ光・ahamo光 10ギガ「1年まるっと割」開始",
+      "announced_at": "2026-12-01",
+      "effective_from": "2026-12-01",
+      "effective_until": null,
+      "end_date_status": "未定",
+      "checked_at": "2026-12-13",
+      "before": "10ギガ通常基本料金",
+      "after": "対象10ギガ定期契約を初めて利用する等の条件で、最大12か月間の基本料金が2,970円（税込）",
+      "eligibility": "対象10ギガ定期契約の初回利用など所定条件を満たす方（提供エリア限定）",
+      "channel": "公式チャネル",
+      "channel_badge": "公式共通",
+      "staff_note": "13か月目以降の通常料金・10ギガ対応ルーター料金・工事費・解約金・提供エリアを必ず併せて案内。携帯とのセット割そのものとは別施策。",
+      "source_urls": [
+        {
+          "label": "ドコモ公式 10ギガ 1年まるっと割",
+          "url": "https://www.docomo.ne.jp/campaign_event/hikari10g_marutto_wari/"
+        }
+      ],
+      "verification_status": "確認済み"
+    },
+    {
+      "id": "au-gold-arigato-20261217",
+      "brand": "au",
+      "brand_label": "au",
+      "category": "端末",
+      "change_type": "新設",
+      "status_group": "active",
+      "title": "au 機種変更ゴールド割／ずっとauでありがとう割（12/17 OPPO Find X10追加予定）",
+      "announced_at": "2026-12-10",
+      "effective_from": "2026-12-17",
+      "effective_until": null,
+      "end_date_status": "未確認",
+      "checked_at": "2026-12-13",
+      "before": "OPPO Find X10 対象外",
+      "after": "機種変更ゴールド割：au PAY ゴールドカード会員等で16,500円割引 ／ ずっとauでありがとう割：au利用10年以上（10年1か月目〜）で最大5,500円割引",
+      "eligibility": "対象機種への機種変更および各カード・長期利用条件を満たす方",
+      "channel": "au取扱店・オンライン等（チャネル別条件要確認）",
+      "channel_badge": "12/17開始予定",
+      "staff_note": "12/13時点では未開始。ゴールド割はカード年会費と適用時期を必ず説明し、長期割との併用可否を公式条件書で確認する。",
+      "source_urls": [
+        {
+          "label": "KDDI ニュースリリース",
+          "url": "https://newsroom.kddi.com/news/detail/kddi_nr-1272_4859.html"
+        },
+        {
+          "label": "au 機種変更ゴールド割",
+          "url": "https://www.au.com/mobile/campaign/2609_gold/"
+        },
+        {
+          "label": "au ずっとauでありがとう割",
+          "url": "https://www.au.com/mobile/campaign/choki2612/"
+        }
+      ],
+      "verification_status": "確認済み"
+    },
+    {
+      "id": "au-uq-mnp-otoku-20261204",
+      "brand": "au",
+      "brand_label": "au / UQ mobile",
+      "category": "MNP",
+      "change_type": "新設",
+      "status_group": "active",
+      "title": "au／UQ mobile MNPおトク割（iPhone 17e 256GB等 最大44,000円引）",
+      "announced_at": "2026-12-04",
+      "effective_from": "2026-12-04",
+      "effective_until": null,
+      "end_date_status": "未定",
+      "checked_at": "2026-12-13",
+      "before": "通常販売価格（例：iPhone 17e 256GB 132,800円）",
+      "after": "他社MNPでiPhone 17e 256GBが最大44,000円割引（公式例 132,800円→88,800円）。auはiPhone 17 256GBも対象",
+      "eligibility": "他社からのMNP（au↔UQ↔povo間の番号移行は他社MNP扱い不可）。沖縄県下au/UQ取扱店・Apple Store対象外",
+      "channel": "対象取扱店・オンライン（条件書照合必須）",
+      "channel_badge": "対象外店舗あり",
+      "staff_note": "対象容量（256GB等）とMNP条件を厳密確認。返却プログラム利用時は別途特典利用料が発生する場合があるため必ず併せて説明する。",
+      "source_urls": [
+        {
+          "label": "au MNPおトク割",
+          "url": "https://www.au.com/mobile/campaign/mnpotoku2612/"
+        },
+        {
+          "label": "UQ MNPおトク割",
+          "url": "https://www.uqwimax.jp/mobile/cp/mnpotoku2612/"
+        }
+      ],
+      "verification_status": "確認済み"
+    },
+    {
+      "id": "povo-matomegai-20261208",
+      "brand": "povo",
+      "brand_label": "povo",
+      "category": "料金プラン",
+      "change_type": "新設",
+      "status_group": "active",
+      "title": "povo データ使い放題（24時間）5回分まとめ買い 1,320円 期間限定提供",
+      "announced_at": "2026-12-08",
+      "effective_from": "2026-12-08",
+      "effective_until": null,
+      "end_date_status": "期間限定（終了日未確認）",
+      "checked_at": "2026-12-13",
+      "before": "都度トッピング購入",
+      "after": "データ使い放題（24時間）5回分を1,320円で一括購入可能（1回あたり264円相当）",
+      "eligibility": "povo2.0契約者（オンライン専用）",
+      "channel": "オンライン専用",
+      "channel_badge": "オンライン限定",
+      "staff_note": "店頭施策ではない。一括購入・コード利用期限・使用開始条件を確認。povo比較時の参考知識として把握しておく。",
+      "source_urls": [
+        {
+          "label": "povo 公式リリース",
+          "url": "https://povo.jp/news/newsrelease/20261208_01/"
+        },
+        {
+          "label": "povo 24時間5回分詳細",
+          "url": "https://povo.jp/topping-list/detail/24h_limit_5tickets/"
+        }
+      ],
+      "verification_status": "確認済み"
+    },
+    {
+      "id": "softbank-hikari-mega-20261201",
+      "brand": "softbank",
+      "brand_label": "SoftBank 光＋",
+      "category": "固定回線・セット割",
+      "change_type": "新設",
+      "status_group": "active",
+      "title": "SoftBank 光＋「2ねんメガ得割」開始（旧 超おうち応援割は11/30終了）",
+      "announced_at": "2026-12-01",
+      "effective_from": "2026-12-01",
+      "effective_until": null,
+      "end_date_status": "未定",
+      "checked_at": "2026-12-13",
+      "before": "旧「超おうち応援割」（2026年11月30日終了）",
+      "after": "乗換・引越しに伴う対象新規契約等で、PayPayカード ゴールド支払なら基本料金2年間半額（その他支払は所定割引）",
+      "eligibility": "対象新規契約等（PayPayカード ゴールドは別途年会費11,000円）",
+      "channel": "公式チャネル",
+      "channel_badge": "公式共通",
+      "staff_note": "旧「超おうち応援割」は終了済みのため案内不可。半額条件にはゴールドカード年会費11,000円が伴う点も含めて冷静に比較する。",
+      "source_urls": [
+        {
+          "label": "SoftBank 光＋ 2ねんメガ得割",
+          "url": "https://www.softbank.jp/internet/info/campaign/20261201a/"
+        }
+      ],
+      "verification_status": "確認済み"
+    },
+    {
+      "id": "softbank-online-flip7-20261222",
+      "brand": "softbank",
+      "brand_label": "SoftBank",
+      "category": "端末",
+      "change_type": "終了予定",
+      "status_group": "ending_soon",
+      "title": "ソフトバンク オンラインショップ割（Galaxy Z Flip7 該当割引 12/22終了予定）",
+      "announced_at": "2026-12-10",
+      "effective_from": "2026-12-01",
+      "effective_until": "2026-12-22",
+      "end_date_status": "終了予定日あり",
+      "checked_at": "2026-12-13",
+      "before": "Galaxy Z Flip7 48回払い 9,360円割引",
+      "after": "2026年12月22日をもって該当割引終了予定（24回払いは対象外）",
+      "eligibility": "ソフトバンクオンラインショップ対象購入者",
+      "channel": "オンライン限定",
+      "channel_badge": "オンライン限定",
+      "staff_note": "オンライン限定施策のため、外販・量販店イベントに自動適用しないよう明確に区別する。",
+      "source_urls": [
+        {
+          "label": "ソフトバンク オンラインショップ割",
+          "url": "https://www.softbank.jp/mobile/campaigns/list/online-shop-wari/"
+        }
+      ],
+      "verification_status": "確認済み"
+    },
+    {
+      "id": "ymobile-cho-otoku-202612",
+      "brand": "ymobile",
+      "brand_label": "Y!mobile",
+      "category": "料金プラン",
+      "change_type": "変更",
+      "status_group": "active",
+      "title": "Y!mobile シンプル3「超！おトク割」＆ おうち割 光セット(A) 適用条件確認",
+      "announced_at": "2026-12-01",
+      "effective_from": "2026-12-01",
+      "effective_until": null,
+      "end_date_status": "未定",
+      "checked_at": "2026-12-13",
+      "before": "旧2025-26親子割（6/1新規受付終了）",
+      "after": "シンプル3 M/Lで条件を満たすと翌月から12か月間 1,100円引き。おうち割光セット(A)▲1,650円と家族割▲1,100円は併用不可",
+      "eligibility": "シンプル3 M/L 対象手続き者",
+      "channel": "公式チャネル",
+      "channel_badge": "公式共通",
+      "staff_note": "他社比較で最頻出の落とし穴：Y!mobileは「光セット割」と「家族割」が併用不可。12/7〜13の新規差分は公式最新ページで要照合。",
+      "source_urls": [
+        {
+          "label": "Y!mobile 料金情報",
+          "url": "https://www.ymobile.jp/sp/price_info_2026/"
+        },
+        {
+          "label": "Y!mobile キャンペーン一覧",
+          "url": "https://www.ymobile.jp/cp/"
+        }
+      ],
+      "verification_status": "一部未確認（直近週の細部差分）"
+    },
+    {
+      "id": "rakuten-find-x10-20261217",
+      "brand": "rakuten",
+      "brand_label": "楽天モバイル",
+      "category": "端末",
+      "change_type": "新設",
+      "status_group": "active",
+      "title": "楽天モバイル OPPO Find X10 発売予定（12/17）＆ 最大16,000pt還元掲載",
+      "announced_at": "2026-12-10",
+      "effective_from": "2026-12-17",
+      "effective_until": null,
+      "end_date_status": "未定",
+      "checked_at": "2026-12-13",
+      "before": "発売前",
+      "after": "OPPO Find X10 本体価格174,990円、対象条件で最大16,000ポイント還元掲載",
+      "eligibility": "MNP・初回申込・支払方法等の個別条件あり",
+      "channel": "楽天モバイル公式",
+      "channel_badge": "12/17発売予定",
+      "staff_note": "ポイント還元後の「実質額」と実際の端末支払額（174,990円）を必ず分けて説明する。",
+      "source_urls": [
+        {
+          "label": "楽天モバイル 製品一覧",
+          "url": "https://network.mobile.rakuten.co.jp/product/"
+        },
+        {
+          "label": "楽天モバイル キャンペーン",
+          "url": "https://network.mobile.rakuten.co.jp/campaign/start-point/"
+        }
+      ],
+      "verification_status": "確認済み"
+    },
+    {
+      "id": "softbank-old-ouchi-ended-20261130",
+      "brand": "softbank",
+      "brand_label": "SoftBank 光",
+      "category": "固定回線・セット割",
+      "change_type": "終了",
+      "status_group": "ended",
+      "title": "【終了済み】SoftBank 光 旧「超おうち応援割」受付終了",
+      "announced_at": "2026-11-30",
+      "effective_from": "2026-01-01",
+      "effective_until": "2026-11-30",
+      "end_date_status": "終了済み",
+      "checked_at": "2026-12-13",
+      "before": "超おうち応援割 受付中",
+      "after": "2026年11月30日で終了し、12/1より「SoftBank 光＋ 2ねんメガ得割」へ移行",
+      "eligibility": "終了済み（新規案内不可）",
+      "channel": "全チャネル",
+      "channel_badge": "終了済み履歴",
+      "staff_note": "終了済み施策です。比較時に古い資料のまま案内しないよう履歴として保持しています。",
+      "source_urls": [
+        {
+          "label": "SoftBank 光 キャンペーン一覧",
+          "url": "https://www.softbank.jp/internet/campaigns/list/"
+        }
+      ],
+      "verification_status": "確認済み"
+    }
+  ]
+}
