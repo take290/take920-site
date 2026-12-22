@@ -8,10 +8,10 @@
     "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_261221_g1.pdf",
     "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261210101000.pdf",
     "https://www.docomo.ne.jp/utility/term/?icid=CRP_common_footer_02_to_CRP_UTI_term#p09",
-    "https://www.docomo-fg.com/info/news_release/20261120_001.html",
     "https://www.docomo-fg.com/info/news_release/20261117_001.html",
     "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261207101000_1.pdf",
-    "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261207101000_2.pdf"
+    "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261207101000_2.pdf",
+    "https://www.docomo-fg.com/info/news_release/20261120_001.html"
   ],
   "povo": [
     "https://povo.jp/spec/",
@@ -26,21 +26,21 @@
     "https://povo.jp/news/newsrelease/20261215_02/",
     "https://povo.jp/news/newsrelease/20261215_01/",
     "https://povo.jp/news/newsrelease/20261210_01/",
-    "https://povo.jp/news/newsrelease/20261201_01/",
     "https://povo.jp/news/newsrelease/20261201_03/",
-    "https://povo.jp/news/newsrelease/20261208_01/",
+    "https://povo.jp/news/newsrelease/20261201_02/",
+    "https://povo.jp/news/newsrelease/20261201_01/",
     "https://povo.jp/news/newsrelease/20261203_01/",
-    "https://povo.jp/news/newsrelease/20261201_02/"
+    "https://povo.jp/news/newsrelease/20261208_01/"
   ],
   "softbank": [
-    "https://www.linemo.jp/process/#sbym",
+    "https://www.softbank.jp/corp/aboutus/public/usim/",
     "https://www.linemo.jp/process/apn/",
-    "https://www.linemo.jp/process/notice_sbym/",
-    "https://www.linemo.jp/service/premium_linemo/",
+    "https://www.linemo.jp/process/#sbym",
     "https://www.linemo.jp/service/paypay/",
-    "https://www.linemo.jp/campaign/free_call2/",
+    "https://www.linemo.jp/service/premium_linemo/",
+    "https://www.linemo.jp/process/notice_sbym/",
     "https://www.linemo.jp/",
-    "https://www.softbank.jp/corp/aboutus/public/usim/"
+    "https://www.linemo.jp/campaign/free_call2/"
   ],
   "ymobile": [
     "https://www.ymobile.jp/sp/simulation/",
@@ -100,9 +100,9 @@
     "https://www.uqwimax.jp/wimax/plan/",
     "https://www.uqwimax.jp/wimax/plan/gigahodai_plus2/",
     "https://www.uqwimax.jp/annai/news_release/202612171.html",
-    "https://www.uqwimax.jp/annai/news_release/202611301.html",
     "https://www.au.com/energy/",
+    "https://www.au.com/payment/card/",
     "https://www.au.com/payment/prepaid/",
-    "https://www.au.com/payment/card/"
+    "https://www.uqwimax.jp/annai/news_release/202611301.html"
   ]
 }
