@@ -5,14 +5,17 @@
     "https://www.docomo.ne.jp/info/news_release/2026/12/14_00.html",
     "https://www.docomo.ne.jp/info/news_release/2026/11/25_00.html",
     "https://www.docomo.ne.jp/info/news_release/2026/11/25_01.html",
+    "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_261225_x1.pdf",
+    "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_261224_e1.pdf",
+    "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261224151000.pdf",
     "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261223111000.pdf",
-    "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_261221_g1.pdf",
-    "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261210101000.pdf",
     "https://www.docomo.ne.jp/utility/term/?icid=CRP_common_footer_02_to_CRP_UTI_term#p09",
-    "https://www.docomo-fg.com/info/news_release/20261117_001.html",
+    "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_261221_g1.pdf",
     "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261207101000_2.pdf",
+    "https://www.docomo-fg.com/info/news_release/20261117_001.html",
+    "https://www.docomo-fg.com/info/news_release/20261120_001.html",
     "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261207101000_1.pdf",
-    "https://www.docomo-fg.com/info/news_release/20261120_001.html"
+    "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261210101000.pdf"
   ],
   "povo": [
     "https://povo.jp/spec/",
@@ -21,20 +24,21 @@
     "https://povo.jp/consider/voice/",
     "https://povo.jp/povo_room/",
     "https://povo.jp/procedure/au/caution/",
+    "https://povo.jp/news/newsrelease/20261224_04/",
     "https://povo.jp/news/newsrelease/20261224_03/",
     "https://povo.jp/news/newsrelease/20261224_02/",
     "https://povo.jp/news/newsrelease/20261224_01/",
     "https://povo.jp/news/newsrelease/20261221_01/",
     "https://povo.jp/news/newsrelease/20261217_02/",
-    "https://povo.jp/news/newsrelease/20261217_01/",
-    "https://povo.jp/news/newsrelease/20261201_01/",
-    "https://povo.jp/news/newsrelease/20261215_01/",
-    "https://povo.jp/news/newsrelease/20261208_01/",
-    "https://povo.jp/news/newsrelease/20261201_02/",
     "https://povo.jp/news/newsrelease/20261210_01/",
+    "https://povo.jp/news/newsrelease/20261217_01/",
+    "https://povo.jp/news/newsrelease/20261208_01/",
     "https://povo.jp/news/newsrelease/20261201_03/",
+    "https://povo.jp/news/newsrelease/20261201_02/",
+    "https://povo.jp/news/newsrelease/20261215_02/",
+    "https://povo.jp/news/newsrelease/20261215_01/",
     "https://povo.jp/news/newsrelease/20261203_01/",
-    "https://povo.jp/news/newsrelease/20261215_02/"
+    "https://povo.jp/news/newsrelease/20261201_01/"
   ],
   "softbank": [
     "https://www.linemo.jp/process/#sbym",
@@ -59,8 +63,8 @@
     "https://www.ymobile.jp/info/press/2026/26111801.html",
     "https://www.ymobile.jp/info/press/2026/26111601.html",
     "https://www.softbank.jp/corp/news/press/sbkk/2026/20261116_01/",
-    "https://www.softbank.jp/mobile/special/hawks-nipponchampions2026/?utm_source=owned&utm_medium=social&utm_campaign=_mobile_hsp_hawkschampion2026_20260928_034",
     "https://www.ymobile.jp/cp/",
+    "https://www.softbank.jp/mobile/special/hawks-nipponchampions2026/?utm_source=owned&utm_medium=social&utm_campaign=_mobile_hsp_hawkschampion2026_20260928_034",
     "https://stn.mb.softbank.jp/S2X1g",
     "https://www.ymobile.jp/info/press/2026/26101602.html",
     "https://www.ymobile.jp/info/press/2026/26102701.html"
@@ -107,9 +111,9 @@
     "https://www.uqwimax.jp/wimax/plan/",
     "https://www.uqwimax.jp/wimax/plan/gigahodai_plus2/",
     "https://www.uqwimax.jp/annai/news_release/202612171.html",
+    "https://www.au.com/energy/",
     "https://www.au.com/payment/prepaid/",
     "https://www.uqwimax.jp/annai/news_release/202611301.html",
-    "https://www.au.com/payment/card/",
-    "https://www.au.com/energy/"
+    "https://www.au.com/payment/card/"
   ]
 }
